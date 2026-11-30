@@ -7647,7 +7647,7 @@ I&#x27;m realizing I don&#x27;t know how to talk about this album very much, and
 <article class="album-card">
   <div class="album-header">
     <span class="placement">7</span>
-    <h2 class="album-title">I Love my Computer - Ninajirachi</h2>
+    <h2 class="album-title">I Love my Computer - Ninajirachi *</h2>
   </div>
   
   <blockquote class="favorite-lyrics">
@@ -8125,12 +8125,13 @@ Perfectly mixed, infectious energy, lyrics that will make you rage and cry - it 
 <br>
 <h2>Post List Clarity (Adjustments after the fact)</h2>
   <ul>
+    <li>Upon returning to this list at the end of 2026, my top 3 albums shifted ever so slightly and are nearly tied for first: (1) People Watching by Sam Fender, I Love My Computer by Ninajirachi, and (3)Soft Spot by Honningbarna.</li>
     <li>I would push Miley Cyrus's *Something Beautiful* down a few spaces to around number 15. It's an amazing experience when listened in full, but lacks single power and it's hard pull out individual lyrics that I would call clever or poetic. </li>
     <li>I would push *Yuki* by Betcover! up at least 10 spaces. I was horribly mistaken when I called it "just jazz". </li>
     <li>I would move Taylor Swift down to number 119. It gets worse every time ecounter "Fate of Ophelia" or frankly even think about the tracklist. My god, "Cancelled" is truly unbelievable.</li>
     <li>Pusha T of Clipse said some truly baffling things about his parenting style that I look down on. I wouldn't change the placement yet but I would acknowledge it in the review because it does recontextualize things.  </li>
     <li>I would move Nourished by Time's *The Passionate Ones* waaaaaaay up to the 5-15 range. That mf makes me want to live.</li>
-    <li>I would move Chuquimamani-Condori's album *Edits* up quite a few places, to around 40 or 45. Just an unbelievably creative and novel experience that won't leave my mind. </li>
+    <li>I would move Chuquimamani-Condori's album *Edits* up quite a few places, to around 20 or 25. Just an unbelievably creative and novel experience that won't leave my mind. </li>
     <li>I would push Dijon's *Baby*, and Bon Iver's *Sable Fable* up 10-20 places, if not more. I love the experience of hating an album upon first listen only to realize that that initial disgust was a reaction to something completely new and unique. Both still suffer from a bit of pretentiousness and lack of easy listenability, but they are two albums that I look back on frequently and fondly today.</li>
     <li>I stand by my comments about Mac Miller's *Balloonerism*, but upon reflection, it's simply a better product than the next ten albums above it.</li>
   </ul>
