@@ -5,90 +5,108 @@ custom_css: albumsof2025.css
 ---
 
 <style>
-  :root {
-    --bg: #fbfaf7;
-    --ink: #1f3a2e;
+.album {
+    container-type: inline-size;
+    text-align: left;            /* overrides the wrapper's justify */
+    --ink: #2c4a3e;
     --muted: #5b5f5c;
     --line: #dcdad4;
     --serif: Georgia, "Times New Roman", serif;
   }
  
-  .wrapper { container-type: inline-size; }
- 
   .card {
     display: grid;
-    grid-template-columns: 1fr 1.1fr;
-    background: var(--bg);
+    grid-template-columns: 44fr 56fr;
+    background: #fbfaf7;
     color: var(--ink);
     border: 1px solid var(--line);
-    overflow: hidden;
+    line-height: 1.2;
   }
  
-  .card-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  /* Square cover, always */
+  .cover {
     display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    align-self: start;
   }
  
-  .card-body {
-    padding: 3rem 3rem 2.5rem;
+  .info {
+    padding: 4cqw;
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: 2.2cqw;
+    min-width: 0;
   }
  
-  /* Shared divider look */
-  .tags, .scores, .quote {
-    margin: 0;
-    padding: 0 0 1.5rem;
-    border-bottom: 1px solid var(--line);
+  /* Header */
+  .head { padding-bottom: 2.2cqw; border-bottom: 1px solid var(--line); }
+  .title {
+    margin: 0 0 1.2cqw;
+    font-size: 2.3cqw;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
   }
- 
-  .tags {
+  .meta {
     display: flex;
     flex-wrap: wrap;
-    gap: 1.25rem;
+    gap: 0.6cqw 2cqw;
+    margin: 0 0 1cqw;
+    padding: 0;
     list-style: none;
-    font-size: 0.7rem;
-    letter-spacing: 0.15em;
+    font-size: 1.05cqw;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .fav {
+    margin: 0;
+    font-size: 1.05cqw;
+    font-weight: 600;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
   }
  
+  /* Scores: labels sit directly above values, values share one baseline */
   .scores {
     display: flex;
-    flex-wrap: wrap;
-    gap: 1.5rem;
+    justify-content: space-between;
+    margin: 0;
+    padding-bottom: 2.2cqw;
+    border-bottom: 1px solid var(--line);
+  }
+  .scores div {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;   /* bottom-align so 2-line labels don't push values down */
+    gap: 0.5cqw;
   }
   .scores dt {
-    font-size: 0.6rem;
-    letter-spacing: 0.1em;
+    font-size: 0.9cqw;
+    font-weight: 600;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
     color: var(--muted);
   }
   .scores dd {
-    margin: 0.25rem 0 0;
-    font: 1.6rem var(--serif);
-  }
- 
-  .quote {
-    font: italic 1.8rem/1.3 var(--serif);
-  }
- 
-  .blurb {
     margin: 0;
-    color: var(--muted);
-    line-height: 1.8;
-    max-width: 48ch;
+    font: 2.4cqw/1 var(--serif);
   }
  
-  /* Stack when the wrapper is narrow (not the screen) */
-  @container (max-width: 600px) {
-    .card { grid-template-columns: 1fr; }
-    .card-img { height: 220px; }
-    .card-body { padding: 1.5rem; gap: 1.25rem; }
-    .scores { gap: 1rem 1.25rem; }
-    .quote { font-size: 1.4rem; }
+  /* Lyric and review */
+  .lyric {
+    margin: 0;
+    padding-bottom: 1.2cqw;
+    border-bottom: 1px solid var(--line);
+    font: italic 2.8cqw/1.2 var(--serif);
+  }
+  .review {
+    margin: 0;
+    font-size: 1.5cqw;
+    line-height: 1.6;
+    color: var(--muted);
   }
 </style>
 
@@ -109,6 +127,7 @@ I also recorded a lot of stats and variables about the albums and tried to find 
 - **Language**:  
 - **Repeat Artists**: 
 <br>
+<br>
 
 ## Artists I am not listening to
 - **Madonna**
@@ -126,39 +145,48 @@ Word
 - **Name**
 Word
 <br>
+<br>
 
 ## Other Artists I listened to this year
 - 
 <br>
+<br>
 
 One final note: As with last year, I wrote almost all of this in a text editor which didn't have spell or grammar check, so if you see any mistakes, assume I'll correct them later. 
 <br>
+<br>
+<br>
 
-<article class="card">
-    <img class="card-img" src="Album Cover.jpg" alt="Album Cover">
-    <div class="card-body">
-      <ul class="tags">
-        <li>Album</li>
-        <li>Genre</li>
-        <li>Subgenre</li>
-        <li>Country</li>
-        <li>Popularity</li>
-        <li>Favorite song: </li>
-      </ul>
+<article class="album">
+  <div class="card">
+    <img class="cover" src="cover.jpg" alt="album cover">
+    <div class="info">
+      <header class="head">
+        <h2 class="title">Album Title - Artist/Band Name</h2>
+        <ul class="meta">
+          <li>Album/EP</li>
+          <li>Genre</li>
+          <li>Subgenre</li>
+          <li>Country</li>
+          <li>Popularity</li>
+        </ul>
+        <p class="fav">Favorite song: Song Name</p>
+      </header>
       <dl class="scores">
-        <div><dt>Nuance</dt><dd>x/5</dd></div>
-        <div><dt>Narrative</dt><dd>x/5</dd></div>
-        <div><dt>Novelty</dt><dd>x/3</dd></div>
-        <div><dt>Bonus</dt><dd>x/3</dd></div>
-        <div><dt>Listenability</dt><dd>x/3</dd></div>
-        <div><dt>Tracklist Diversity</dt><dd>x/2</dd></div>
-        <div><dt>%</dt><dd>100%</dd></div>
+        <div><dt>Nuance</dt><dd>X/5</dd></div>
+        <div><dt>Narrative</dt><dd>X/5</dd></div>
+        <div><dt>Novelty</dt><dd>X/3</dd></div>
+        <div><dt>Listenability</dt><dd>X/3</dd></div>
+        <div><dt>Tracklist<br>Diversity</dt><dd>X/2</dd></div>
+        <div><dt>Bonus</dt><dd>X/3</dd></div>
+        <div><dt>%</dt><dd>100</dd></div>
         <div><dt>Grade</dt><dd>A+</dd></div>
       </dl>
-      <blockquote class="quote">“Lyrics go here”</blockquote>
-      <p class="blurb">Review goes here.</p>
+      <p class="lyric">Favorite Lyric</p>
+      <p class="review">Review</p>
     </div>
-  </article>
+  </div>
+</article>
 
 <h2>My Personal "Guitarist of the Year" Ranking</h2>
 <ul>
