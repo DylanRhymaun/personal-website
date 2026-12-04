@@ -12,19 +12,9 @@ custom_css: albumsof2025.css
     --line: #dcdad4;
     --serif: Georgia, "Times New Roman", serif;
   }
-
-  .wrapper{
-    container-type: inline-size;
-  }
-
-  @container (max-width: 600px) {
-    .card { grid-template-columns: 1fr; }
-    .card-img { height: 220px; }
-    .card-body { padding: 1.5rem; gap: 1.25rem; }
-    .scores { gap: 1rem 1.25rem; }
-    .quote { font-size: 1.4rem; }
-  }
-
+ 
+  .wrapper { container-type: inline-size; }
+ 
   .card {
     display: grid;
     grid-template-columns: 1fr 1.1fr;
@@ -33,28 +23,28 @@ custom_css: albumsof2025.css
     border: 1px solid var(--line);
     overflow: hidden;
   }
-
+ 
   .card-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
   }
-
+ 
   .card-body {
     padding: 3rem 3rem 2.5rem;
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
   }
-
+ 
   /* Shared divider look */
   .tags, .scores, .quote {
     margin: 0;
     padding: 0 0 1.5rem;
     border-bottom: 1px solid var(--line);
   }
-
+ 
   .tags {
     display: flex;
     flex-wrap: wrap;
@@ -64,7 +54,7 @@ custom_css: albumsof2025.css
     letter-spacing: 0.15em;
     text-transform: uppercase;
   }
-
+ 
   .scores {
     display: flex;
     flex-wrap: wrap;
@@ -80,23 +70,25 @@ custom_css: albumsof2025.css
     margin: 0.25rem 0 0;
     font: 1.6rem var(--serif);
   }
-
+ 
   .quote {
     font: italic 1.8rem/1.3 var(--serif);
   }
-
+ 
   .blurb {
     margin: 0;
     color: var(--muted);
     line-height: 1.8;
     max-width: 48ch;
   }
-
-  /* Stack on small screens */
-  @media (max-width: 700px) {
+ 
+  /* Stack when the wrapper is narrow (not the screen) */
+  @container (max-width: 600px) {
     .card { grid-template-columns: 1fr; }
-    .card-img { height: 240px; }
-    .card-body { padding: 1.5rem; }
+    .card-img { height: 220px; }
+    .card-body { padding: 1.5rem; gap: 1.25rem; }
+    .scores { gap: 1rem 1.25rem; }
+    .quote { font-size: 1.4rem; }
   }
 </style>
 
