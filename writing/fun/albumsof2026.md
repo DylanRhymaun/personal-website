@@ -5,7 +5,99 @@ custom_css: albumsof2025.css
 ---
 
 <style>
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1f3a2e;
+    --muted: #5b5f5c;
+    --line: #dcdad4;
+    --serif: Georgia, "Times New Roman", serif;
+  }
 
+  .wrapper{
+    container-type: inline-size;
+  }
+
+  @container (max-width: 600px) {
+    .card { grid-template-columns: 1fr; }
+    .card-img { height: 220px; }
+    .card-body { padding: 1.5rem; gap: 1.25rem; }
+    .scores { gap: 1rem 1.25rem; }
+    .quote { font-size: 1.4rem; }
+  }
+
+  .card {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    background: var(--bg);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+
+  .card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .card-body {
+    padding: 3rem 3rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  /* Shared divider look */
+  .tags, .scores, .quote {
+    margin: 0;
+    padding: 0 0 1.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    list-style: none;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .scores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  .scores dt {
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .scores dd {
+    margin: 0.25rem 0 0;
+    font: 1.6rem var(--serif);
+  }
+
+  .quote {
+    font: italic 1.8rem/1.3 var(--serif);
+  }
+
+  .blurb {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 48ch;
+  }
+
+  /* Stack on small screens */
+  @media (max-width: 700px) {
+    .card { grid-template-columns: 1fr; }
+    .card-img { height: 240px; }
+    .card-body { padding: 1.5rem; }
+  }
 </style>
 
 <br>
