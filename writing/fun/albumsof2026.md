@@ -7,11 +7,15 @@ custom_css: albumsof2025.css
 <style>
 .album {
     container-type: inline-size;
-    text-align: left;            /* overrides the wrapper's justify */
+    text-align: left;            /* overrides the wrapper */
     --ink: #2c4a3e;
     --muted: #5b5f5c;
     --line: #dcdad4;
-    --serif: Georgia, "Times New Roman", serif;
+    --serif: "Atkinson Hyperlegible Next", sans-serif;
+    width: max(100%, 50vw);
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
   }
  
   .card {
@@ -216,5 +220,5 @@ One final note: As with last year, I wrote almost all of this in a text editor w
   <li>1. </li>
 </ul>
 <br>
-  <a href="https://www.dylanrhymaun.com/writing/fun/albumsof2025.html" target="_blank" style="text-decoration: underline;">Check out my top albums of 2025!</a>
+  <a href="https://www.dylanrhymaun.com/writing/fun/albumsof2025.html" target="_blank" style="text-decoration: underline;">Check out my top albums of 2025!</a><br>
   <a href="https://www.dylanrhymaun.com/writing/fun/albumsof2024.html" target="_blank" style="text-decoration: underline;">Or even my top albums of 2024!</a>
