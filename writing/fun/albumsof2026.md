@@ -50,7 +50,31 @@ Word
 One final note: As with last year, I wrote almost all of this in a text editor which didn't have spell or grammar check, so if you see any mistakes, assume I'll correct them later. 
 <br>
 
-
+<article class="card">
+    <img class="card-img" src="Album Cover.jpg" alt="Album Cover">
+    <div class="card-body">
+      <ul class="tags">
+        <li>Album</li>
+        <li>Genre</li>
+        <li>Subgenre</li>
+        <li>Country</li>
+        <li>Popularity</li>
+        <li>Favorite song: </li>
+      </ul>
+      <dl class="scores">
+        <div><dt>Nuance</dt><dd>x/5</dd></div>
+        <div><dt>Narrative</dt><dd>x/5</dd></div>
+        <div><dt>Novelty</dt><dd>x/3</dd></div>
+        <div><dt>Bonus</dt><dd>x/3</dd></div>
+        <div><dt>Listenability</dt><dd>x/3</dd></div>
+        <div><dt>Tracklist Diversity</dt><dd>x/2</dd></div>
+        <div><dt>%</dt><dd>100%</dd></div>
+        <div><dt>Grade</dt><dd>A+</dd></div>
+      </dl>
+      <blockquote class="quote">“Lyrics go here”</blockquote>
+      <p class="blurb">Review goes here.</p>
+    </div>
+  </article>
 
 <h2>My Personal "Guitarist of the Year" Ranking</h2>
 <ul>

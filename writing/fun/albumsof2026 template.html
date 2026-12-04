@@ -1,32 +1,30 @@
-<article class="card">
-  <img class="card-img" src="pool.jpg" alt="Pool at Casa Oliva">
-
-  <div class="card-body">
-    <ul class="tags">
-      <li>Album</li>
-      <li>Genre</li>
-      <li>Subgenre</li>
-      <li>Country</li>
-      <li>Popularity</li>
-      <li>Favorite song: </li>
-    </ul>
-
-    <dl class="scores">
-      <div><dt>Nuance</dt><dd>x/5</dd></div>
-      <div><dt>Narrative</dt><dd>x/5</dd></div>
-      <div><dt>Novelty</dt><dd>x/3</dd></div>
-      <div><dt>Bonus</dt><dd>x/3</dd></div>
-      <div><dt>Listenability</dt><dd>x/3</dd></div>
-      <div><dt>Tracklist Diversity</dt><dd>x/2</dd></div>
-      <div><dt>%</dt><dd>100%</dd></div>
-      <div><dt>Grade</dt><dd>A+</dd></div>
-    </dl>
-
-    <blockquote class="quote">“Lyrics go here”</blockquote>
-
-    <p class="blurb">Review goes here.</p>
-  </div>
-</article>
+<div class="wrapper">
+  <article class="card">
+    <img class="card-img" src="Album Cover.jpg" alt="Album Cover">
+    <div class="card-body">
+      <ul class="tags">
+        <li>Album</li>
+        <li>Genre</li>
+        <li>Subgenre</li>
+        <li>Country</li>
+        <li>Popularity</li>
+        <li>Favorite song: </li>
+      </ul>
+      <dl class="scores">
+        <div><dt>Nuance</dt><dd>x/5</dd></div>
+        <div><dt>Narrative</dt><dd>x/5</dd></div>
+        <div><dt>Novelty</dt><dd>x/3</dd></div>
+        <div><dt>Bonus</dt><dd>x/3</dd></div>
+        <div><dt>Listenability</dt><dd>x/3</dd></div>
+        <div><dt>Tracklist Diversity</dt><dd>x/2</dd></div>
+        <div><dt>%</dt><dd>100%</dd></div>
+        <div><dt>Grade</dt><dd>A+</dd></div>
+      </dl>
+      <blockquote class="quote">“Lyrics go here”</blockquote>
+      <p class="blurb">Review goes here.</p>
+    </div>
+  </article>
+</div>
 
 <style>
   :root {
@@ -35,6 +33,18 @@
     --muted: #5b5f5c;
     --line: #dcdad4;
     --serif: Georgia, "Times New Roman", serif;
+  }
+
+  .wrapper{
+    container-type: inline-size;
+  }
+
+  @container (max-width: 600px) {
+    .card { grid-template-columns: 1fr; }
+    .card-img { height: 220px; }
+    .card-body { padding: 1.5rem; gap: 1.25rem; }
+    .scores { gap: 1rem 1.25rem; }
+    .quote { font-size: 1.4rem; }
   }
 
   .card {
