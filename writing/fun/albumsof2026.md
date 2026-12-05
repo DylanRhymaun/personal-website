@@ -163,7 +163,7 @@ One final note: As with last year, I wrote almost all of this in a text editor w
 
 <article class="album">
   <div class="card">
-    <img class="cover" src="cover.jpg" alt="album cover">
+    <img src="https://pisstheband.bandcamp.com/album/you-made-me-skin-on-linen" alt="Album Cover">
     <div class="info">
       <header class="head">
         <h2 class="title">Album Title - Artist/Band Name</h2>
