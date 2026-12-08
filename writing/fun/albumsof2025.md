@@ -105,7 +105,7 @@ I’ve listened to the past few Weeknd albums in full, and every one of them was
 - Hakushi Hasegawa is also an artist who would've disrupted last year's AOTY list. Truly innovative stuff. 
 <br>
 <br>
-<p>One final note: <strong>I wrote almost all of this in a text editor which didn't have spellcheck or grammar check,</strong> so if you see any mistakes, assume I know how to spell. If you see sentences with one too many commas, assume I'm consciously doing a stream of consciousness.</p>
+<p>One final note: <strong>I wrote almost all of this in a text editor which didn't have spellcheck or grammar check,</strong> so if you see any mistakes, assume I know how to spell. If you see sentences with one too many commas, assume I'm on a stream of consciousness.</p>
 <br>Also, apologies for the low res images. I made this site before I knew how to embed images so I downsized them and stored them locally. Still could've afforded to add a few more pixels but I'm not about to fetch them all over again. 
 <br>
 <br>
