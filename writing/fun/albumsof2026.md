@@ -161,6 +161,7 @@ One final note: As with last year, I wrote almost all of this in a text editor w
 <br>
 <br>
 
+<!-- TEST 1 -->
 <article class="album">
   <div class="card">
     <img src="https://f4.bcbits.com/img/a0848761897_10.jpg" alt="Album Cover">
@@ -188,6 +189,36 @@ One final note: As with last year, I wrote almost all of this in a text editor w
       </dl>
       <p class="lyric">Favorite Lyric</p>
       <p class="review">Review</p>
+    </div>
+  </div>
+</article>
+
+<!-- TEST 2 -->
+<article class="album">
+  <div class="card">
+    <img class="cover" src="https://f4.bcbits.com/img/a0848761897_10.jpg" alt="album cover">
+    <div class="info">
+      <header class="head">
+        <div>
+          <p class="band">Band Name</p>
+          <h2 class="title">Album Title</h2>
+        </div>
+        <p class="rank"><span>#</span>Num</p>
+      </header>
+      <ul class="pills">
+        <li>Primary Genre</li>
+        <li>Subgenre</li>
+        <li>Country</li>
+        <li>Language</li>
+        <li>Album/Ep</li>
+      </ul>
+      <p class="lyric">Favorite Lyric</p>
+      <p class="review">Full review paragraph</p>
+      <p class="review"><strong>Favorite Song: </strong>SongName</p>
+      <a class="listen" href="LINK">
+        <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
+        Listen
+      </a>
     </div>
   </div>
 </article>
