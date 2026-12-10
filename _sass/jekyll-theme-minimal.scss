@@ -25,6 +25,10 @@ body {
   text-align: justify;
 }
 
+  @media (max-width: 1100px) {
+  body { font-size: 1.15em; }
+}
+
 /*
 @media (max-width: 1100px) {
   .wrapper {
@@ -306,7 +310,3 @@ a {
   }
 }
   */
-
-  @media (max-width: 1100px) {
-  body { font-size: 1.15em; }
-}
