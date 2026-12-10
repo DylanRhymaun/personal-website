@@ -187,7 +187,7 @@ One final note: As with last year, I wrote almost all of this in a text editor w
         <li>Album/Ep</li>
       </ul>
       <p class="lyric">Favorite Lyric</p>
-      <p class="review">Full review paragraph</p>
+      <p class="review">Full review paragraph. Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test Test </p>
       <p class="review"><strong>Favorite Song: </strong>SongName</p>
       <a class="listen" href="LINK">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
@@ -196,6 +196,7 @@ One final note: As with last year, I wrote almost all of this in a text editor w
     </div>
   </div>
 </article>
+<br>
 
 <h2>My Personal "Guitarist of the Year" Ranking</h2>
 <ul>
