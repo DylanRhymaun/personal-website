@@ -35,6 +35,7 @@ custom_css: albumsof2025.css
     min-height: 41cqw;
     object-fit: cover;
     background: #d6d7cd;
+    margin: 0; 
   }
  
   .info {
@@ -61,6 +62,8 @@ custom_css: albumsof2025.css
   .title {
     margin: 0;
     font: 3.6cqw/1.1 var(--serif);
+    width: auto; 
+    text-align: left; 
   }
   .rank {
     margin: 0;
