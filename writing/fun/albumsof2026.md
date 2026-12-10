@@ -158,7 +158,14 @@ Word
 <br>
 
 ## Other Artists I listened to this year
-- 
+- MJ Lenderman
+- EsDeeKid
+- Theodora
+- Michael Hedges
+- Paul Winter
+- Plains
+- H. Pruz
+- Samia
 <br>
 <br>
 
