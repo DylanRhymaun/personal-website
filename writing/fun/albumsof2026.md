@@ -121,6 +121,28 @@ custom_css: albumsof2025.css
     text-decoration: none;
   }
   .listen svg { width: 0.9cqw; height: auto; }
+
+  @container (max-width: 560px) {
+  /* Cover on top, text below */
+  .card { grid-template-columns: 1fr; }
+  .cover { height: auto; min-height: 0; aspect-ratio: 1; }
+ 
+  .info { padding: 6cqw; gap: 4.5cqw; }
+ 
+  .band  { font-size: 3.3cqw; margin-bottom: 1cqw; }
+  .title { font-size: 7cqw; }
+  .rank  { font-size: 9cqw; padding-left: 4cqw; }
+  .rank span { font-size: 3.6cqw; margin-right: 0.5cqw; }
+ 
+  .pills { gap: 2cqw; padding-bottom: 4.5cqw; }
+  .pills li { font-size: 3.3cqw; padding: 1.4cqw 2.6cqw; }
+ 
+  .lyric { font-size: 4.8cqw; padding-bottom: 4.5cqw; }
+  .review { font-size: 4cqw; }
+ 
+  .listen { font-size: 3.8cqw; padding: 3cqw 5.5cqw; gap: 2cqw; }
+  .listen svg { width: 2.2cqw; }
+}
 </style>
 
 <br>
