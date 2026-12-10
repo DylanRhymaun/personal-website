@@ -5,7 +5,119 @@ custom_css: albumsof2025.css
 ---
 
 <style>
-
+.album {
+    container-type: inline-size;
+    width: max(100%, 50vw);          /* overflow the wrapper up to 50% of screen */
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: left;                /* overrides the wrapper's justify */
+    --ink: #24402f;
+    --muted: #5b5f5c;
+    --line: #dcdad4;
+    --pill: #e9ede6;
+    --serif: Georgia, "Times New Roman", serif;
+  }
+ 
+  .card {
+    display: grid;
+    grid-template-columns: 41fr 59fr;
+    background: #fbfaf7;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+ 
+  /* Square cover, grows if the text side gets taller */
+  .cover {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 41cqw;
+    object-fit: cover;
+    background: #d6d7cd;
+  }
+ 
+  .info {
+    padding: 3cqw;
+    display: flex;
+    flex-direction: column;
+    gap: 1.9cqw;
+    min-width: 0;
+  }
+ 
+  /* Header: band + title left, rank right */
+  .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .band {
+    margin: 0 0 0.4cqw;
+    font-size: 1.5cqw;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .title {
+    margin: 0;
+    font: 3.6cqw/1.1 var(--serif);
+  }
+  .rank {
+    margin: 0;
+    padding-left: 1.8cqw;
+    border-left: 1px solid var(--line);
+    font: 4.6cqw/1 var(--serif);
+  }
+  .rank span { font-size: 1.7cqw; margin-right: 0.2cqw; }
+ 
+  /* Pills */
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8cqw;
+    margin: 0;
+    padding: 0 0 1.9cqw;
+    list-style: none;
+    border-bottom: 1px solid var(--line);
+  }
+  .pills li {
+    padding: 0.6cqw 1.1cqw;
+    background: var(--pill);
+    border-radius: 999px;
+    font-size: 1.35cqw;
+    font-weight: 600;
+    color: #455c4e;
+  }
+ 
+  /* Lyric and review */
+  .lyric {
+    margin: 0;
+    padding-bottom: 1.9cqw;
+    border-bottom: 1px solid var(--line);
+    font: italic 2.1cqw/1.2 var(--serif);
+  }
+  .review {
+    margin: 0;
+    font-size: 1.5cqw;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+ 
+  /* Listen button */
+  .listen {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.9cqw;
+    align-self: flex-start;
+    padding: 1.4cqw 2.2cqw;
+    background: var(--ink);
+    color: #fff;
+    border-radius: 999px;
+    font-size: 1.4cqw;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .listen svg { width: 0.9cqw; height: auto; }
 </style>
 
 <br>
