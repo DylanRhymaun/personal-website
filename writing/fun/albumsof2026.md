@@ -150,7 +150,10 @@ custom_css: albumsof2025.css
 <br>
 <br>
 ## Introduction
-Word
+So I've been doing this for close to 10 years now and last year was an anomoly in that I tried to be somewhat objective in my rankings of albums by assigning scores to certain aspects such as novelty and narrative. I started this year by doing the same thing, but more than a few albums from 2026 really challenged my willingness to continue doing it, and objectivity was slowly abandoned altogether. <br>
+Therefore I would call this less of my rankings and more "how much certain music influenced me this year". More accuratley, or cringeworthy, "the soundtrack to my year". <br>
+And what can be said about my 2026? On a personal front, I got my Master's degree, started living without roommates for the first time, I had an unholy amount of anxiety about letting life leave me behind, and I was surrounded by death more than ever before. By the end of the year, I'm still applying for jobs out of Vermont amidst rising rumors of mass layoffs at my work while looking at blood tests that show... <br>
+An expected transition from there would be "And all that was demonstrated in the music that influenced me the most this year", but that's not the case at all. In regards to this yearly project I do, I can't help but compare it to last year. With the exception of my top two albums of '26, I did not fall in love with any music this year as much as I did my top 7 of '25. 
 
 <br>
 I also recorded a lot of stats and variables about the albums and tried to find correlations both to check for any bias, and out of pure curiosity. Here are some random useless pieces of info:
