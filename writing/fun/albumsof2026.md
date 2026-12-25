@@ -158,6 +158,7 @@ I can't help but compare it to last year. With the exception of my top two album
 Regardless, I was affected by more than a few albums on this list, even if I didn't fall in love with as many as I did last year. Here's to a brighter 2027 with more change and passion for human self expression. 
 
 <br>
+<br>
 I also recorded a lot of stats and variables about the albums and tried to find correlations both to check for any bias, and out of pure curiosity. Here are some random useless pieces of info:
 - **Gender**: 48% of albums were I identified as Women-led, 43% as male-led, 6% as equal, and 2% were from nonbinary artists. 
 - **Popularity**: I estimated 11% of albums were from complete unknowns, 40% were from "up-and comers", 21% were from artists known within their subgenres, 17% were A-listers, and 22% were from international superstars. I
