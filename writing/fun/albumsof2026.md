@@ -167,21 +167,33 @@ I also recorded a lot of stats and variables about the albums and tried to find 
 <br>
 <br>
 
-## Artists I am not listening to
+## Albums on my radar that I ended up skipping
+Albums by: 
+- **99 Neighbors**
+- **Bruno Mars**
+- **Cal1kath**
+- **Fakemink**
+- **Glaive**
+- **Gorillaz**
+- **Ive**
+- **Jack White**
+- **Jane Remover**
+- **Jungle**
+- **Kneecap**
+- **Luci Gang**
 - **Madonna**
-Word
+- **MGNA Carta**
+- **Overmono**
+- **Shuta Hasanuma**
+- **Snail Mail**
+- **Spill Tab**
+- **Thaiboy Digital**
+- **Tom Misch**
+- **Tommy Fleece**
+- **Vince Staples**
+- **Wiki**
+- **Yellow Days**
 
-- **Name**
-Word
-
-- **Name**
-Word
-
-- **Name**
-Word
-
-- **Name**
-Word
 <br>
 <br>
 
