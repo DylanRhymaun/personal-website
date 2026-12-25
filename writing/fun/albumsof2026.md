@@ -221,20 +221,6 @@ One final note: As with last year, I wrote almost all of this in a text editor w
 
 <!-- LIST ENDS HERE -->
 
-<h2>My Personal "Guitarist of the Year" Ranking</h2>
-<ul>
-  <li> 10. </li>
-  <li> 9. </li>
-  <li> 8. </li>
-  <li> 7. </li>
-  <li> 6. </li>
-  <li> 5. </li>
-  <li> 4. </li>
-  <li> 3. </li>
-  <li> 2. </li>
-  <li> 1. </li>
-</ul>
-<br>
 <h2>My Pesonal "Vocalist of the Year" Ranking</h2>
 <ul>
   <li>10. </li>
@@ -249,6 +235,26 @@ One final note: As with last year, I wrote almost all of this in a text editor w
   <li>1. </li>
 </ul>
 <br>
+<h2>My Personal "Guitarist of the Year" Ranking</h2>
+<ul>
+  <li> 5. </li>
+  <li> 4. </li>
+  <li> 3. </li>
+  <li> 2. </li>
+  <li> 1. </li>
+</ul>
+<br>
+<h2>My Personal "Producer of the Year" Ranking</h2>
+<ul>
+  <li> 5. </li>
+  <li> 4. </li>
+  <li> 3. </li>
+  <li> 2. </li>
+  <li> 1. </li>
+</ul>
+<br>
+
+
   <a href="https://www.dylanrhymaun.com/writing/fun/albumsof2025.html" target="_blank" style="text-decoration: underline;">Check out my top albums of 2025!</a><br>
   <a href="https://www.dylanrhymaun.com/writing/fun/albumsof2024.html" target="_blank" style="text-decoration: underline;">Or even my top albums of 2024!</a>
   <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="text-decoration: underline;">or 2023?</a>
