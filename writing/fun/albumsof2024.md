@@ -16,6 +16,11 @@ body {
   margin: 0 auto !important; 
 }
 
+.cover {
+	display: block;
+	max-width: 600px;
+}
+
 /* --- MOBILE SPECIFIC FIXES --- */
 
 @media (max-width: 1100px) {
