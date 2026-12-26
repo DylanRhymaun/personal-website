@@ -293,7 +293,7 @@ These birds not meant to fly alone</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">With you, I want to do what spring does to the trees</p>
       <p class="review">Didn&#x27;t spend enough time on it to form a strong enough opinion. It&#x27;s a louder, more metal version of what 2Hollis has released in the past, though every extra layer of sound further muddies my understanding of what it is.</p>
       <p class="review"><strong>Favorite Song: </strong>Pressure</p>
       <a class="listen" href="https://www.youtube.com/watch?v=fZOQrZszU24">
@@ -349,8 +349,8 @@ These birds not meant to fly alone</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
-      <p class="review">Didn&#x27;t spend enough time on it to form a strong enough opinion.</p>
+      <p class="lyric">N/A</p>
+      <p class="review">Didn&#x27;t spend enough time on it to form a strong enough opinion. I wish it had more teeth. </p>
       <p class="review"><strong>Favorite Song: </strong>Secret Language</p>
       <a class="listen" href="https://www.youtube.com/watch?v=O6mRxDItyWQ">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
@@ -378,7 +378,7 @@ These birds not meant to fly alone</p>
         <li>Album</li>
         <li>Is like... Playboi Carti</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">N/A</p>
       <p class="review">I had no prior familiarity with this artist but I gave this a listen because I was on a long drive, Spotify had it on the front page, and I thought the album cover was somewhat interesting. The second good thing I can say about it besides the good album cover is that the diversity of sounds on here is very respectable. Problem is, it&#x27;s a diverse sampling of inauthentic, half-baked bullshit.</p>
       <p class="review"><strong>Favorite Song: </strong>N/A</p>
       <a class="listen" href="https://www.youtube.com/watch?v=nYCpOY9J_QY">
@@ -406,7 +406,7 @@ These birds not meant to fly alone</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">I've got my own god. He drives a fast car.</p>
       <p class="review">Holy fall off. Absolutely painful listen. I can&#x27;t even find the words to describe what Miley could have been going for here.</p>
       <p class="review"><strong>Favorite Song: </strong>Different Religion</p>
       <a class="listen" href="https://www.youtube.com/watch?v=966zTPOgf7c">
@@ -434,7 +434,7 @@ These birds not meant to fly alone</p>
         <li>Korean</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">N/A</p>
       <p class="review">My fault for giving them a chance. &quot;Swim&quot; is decent enough though, and having one good song is more than I can say about the prior albums. &lt;br&gt;
 As a side, it&#x27;s a real shame everyone in BTS is obligated to go along with... whatever they do right. I still haven&#x27;t figured out what that is in terms of why audiences love them. I do really enjoy the solo work of RM and Suga though, hence why I gave this an honest shot in the first place despite hating much of what I&#x27;ve heard from the collective in the past.</p>
       <p class="review"><strong>Favorite Song: </strong>Swim</p>
@@ -463,7 +463,7 @@ As a side, it&#x27;s a real shame everyone in BTS is obligated to go along with.
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">N/A</p>
       <p class="review">BOOOOOOOOO&lt;br&gt;
 Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still pretty decent (along with its stellar music video) but the album as a whole feels so overdone in the context of his previous work.</p>
       <p class="review"><strong>Favorite Song: </strong>Past Won&#x27;t Leave My Bed</p>
@@ -492,7 +492,7 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
         <li>Korean</li>
         <li>EP</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">Who's your bias? I'm your bias.</p>
       <p class="review">Welp, they finally missed. Illit&#x27;s lamest release by quite a stretch that also falls victim to the gnarlification virus (pop artists seeking virality through their music through any means possible - see &quot;Gnarly&quot; by Katseye and &quot;Sphagetti&quot; by Le Sserafim, amongst others).</p>
       <p class="review"><strong>Favorite Song: </strong>Paw, Paw!</p>
       <a class="listen" href="https://www.youtube.com/watch?v=IZUFk_GdS9Y&amp;pp=ygUNaWxsaXQgcGF3IHBhdw%3D%3D">
@@ -520,7 +520,7 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
         <li>Korean</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">So I choose iffy iffy</p>
       <p class="review">You cannot interpolate the macarena and expect me to take you seriously. Pure Sphagetti/Gnarglification slop apart from one or two tracks. Really sad state of affairs in Kpop right now.</p>
       <p class="review"><strong>Favorite Song: </strong>Iffy Iffy</p>
       <a class="listen" href="https://www.youtube.com/watch?v=nMx-tMPidK4&amp;pp=ygUVaWZmeSBpZmZ5IGxlIHNzZXJhZmlt0gcJCcQIAYcqIYzv">
@@ -548,7 +548,7 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">It was a long day for Jesus and a quiet night in California</p>
       <p class="review">I am a huge Cameron Winter and Geese defender but this was a terrible experience. So drawn out and overdramatic, with new songs that feel thrown in rather than having any cohesion with the rest of his discography, and worst of all, an audience who had little respect for the format things were being presented in. This did not have to be made.</p>
       <p class="review"><strong>Favorite Song: </strong>Love Takes Miles</p>
       <a class="listen" href="https://www.youtube.com/watch?v=14iiqoTQDx8&amp;pp=ygUcY2FtZXJvbiB3aW50ZXIgY2FybmVnaWUgaGFsbA%3D%3D">
@@ -577,7 +577,7 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
         <li>Album</li>
         <li>Is like... Aespa</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">Rolled up in it, windows tinted. Can't see through it, but they know who’s in it.</p>
       <p class="review">A worthy followup to 2024&#x27;s &lt;i&gt;Awe&lt;/i&gt;, but has more than a few duds and is overall very unsurprising.</p>
       <p class="review"><strong>Favorite Song: </strong>Gala</p>
       <a class="listen" href="https://www.youtube.com/watch?v=8cEdndsuzSE&amp;pp=ygUHeGcgZ2FsYQ%3D%3D">
@@ -605,7 +605,7 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">I got the bacon and no one to bring it home to</p>
       <p class="review">Unfortunate snoozefest. I think Kacey needed a lot more time to figure out what she wanted this album to be, because what it is is a big pile of nothing.</p>
       <p class="review"><strong>Favorite Song: </strong>Believe in Ghosts</p>
       <a class="listen" href="https://www.youtube.com/watch?v=5aXZ0fjAiho">
@@ -633,7 +633,7 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
         <li>N/A</li>
         <li>EP</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">[Instrumental]</p>
       <p class="review">It is what it is. Los Thuthanaka is a sibling duo that released a couple projects last year, the collaboration of which was Pitchfork&#x27;s album of the year. The other, &quot;Edits&quot;, a solo project by one of the siblings Elysia Crampton AKA Chiquimamani Condori, was one of the most unique and exciting albums I&#x27;ve ever heard in my life. I wasn&#x27;t as big of a fan of their collaborative work, so I shouldn&#x27;t be so surprised that this didn&#x27;t hit with me, but I can&#x27;t say it isn&#x27;t still experimental. I just wish they made it more enjoyable.</p>
       <p class="review"><strong>Favorite Song: </strong>Quta</p>
       <a class="listen" href="https://www.youtube.com/watch?v=fgvyrFE2Tr4">
@@ -662,7 +662,7 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
         <li>Album</li>
         <li>Is like... Loona</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">N/A</p>
       <p class="review">Cute, but not going to blow you away apart from a few vocal moments. I like her though. She&#x27;s cute and you can tell the music isn&#x27;t 100% corporatized. Maybe 85%.</p>
       <p class="review"><strong>Favorite Song: </strong>Canary</p>
       <a class="listen" href="https://www.youtube.com/watch?v=9-CMEIj0M0s">
@@ -718,7 +718,7 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">But it's the same shit, the rock, a pocket full of knots</p>
       <p class="review">This album is in a lot of list&#x27;s top 20, but I don&#x27;t really get the hype. It&#x27;s not bad or unenjoyable, but it landed a bit flat for me.</p>
       <p class="review"><strong>Favorite Song: </strong>Same Sh!t</p>
       <a class="listen" href="https://www.youtube.com/watch?v=z_8vbppalKo">
@@ -743,7 +743,7 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
         <li>R&amp;B</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">N/A</p>
       <p class="review">Like &quot;it&#x27;s Been Awful&quot;, a lot of people liked this album but I found it a bit forgettable. I think it just takes a lot to get me to listen to R&amp;B casually. Stronger second half though.</p>
       <p class="review"><strong>Favorite Song: </strong>The Bridge</p>
       <a class="listen" href="https://www.youtube.com/watch?v=DrjRQyQFGh4">
@@ -816,7 +816,7 @@ Fantano, word for word, when I was a kid</p>
     <div class="info">
       <header class="head">
         <div>
-          <p class="band">Jesse Ware</p>
+          <p class="band">Jessie Ware</p>
           <h2 class="title">Superbloom</h2>
         </div>
         <p class="rank"><span>#</span>85</p>
@@ -828,7 +828,7 @@ Fantano, word for word, when I was a kid</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">I don't need faster, I need stronger</p>
       <p class="review">This lady is too damn horny!</p>
       <p class="review"><strong>Favorite Song: </strong></p>
       <a class="listen" href="https://www.youtube.com/watch?v=blH4xUJmq88">
@@ -885,7 +885,7 @@ It&#x27;s not a fantasy to live like the water does</p>
         <li>English</li>
         <li>EP</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">"I have no offering for kneeling men upon the ground.<br>Only thoughts I've thrown from acres colliding with their plows."</p>
       <p class="review">Terrifying!</p>
       <p class="review"><strong>Favorite Song: </strong>Believe Me</p>
       <a class="listen" href="https://www.youtube.com/watch?v=qMjjb0aWCgk">
