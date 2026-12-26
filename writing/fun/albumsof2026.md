@@ -3020,7 +3020,7 @@ had a good time, what it do to me</p>
       </ul>
       <p class="lyric">I&#x27;m becoming a river.
 A river without a name.</p>
-      <p class="review">Not going to be everyone&#x27;s cup of tea but</p>
+      <p class="review">Not going to be everyone&#x27;s cup of tea but I found this record to be incredibly moving and creative. I heard they're a typical metal band that kept the instrumentation but swapped their instruments for those made in indigenous Amazonian communities, and each song was about experiences on various Rivers in Brazil. Don't quote me on that but it's completely believable to me. </p>
       <p class="review"><strong>Favorite Song: </strong>Caminhos De Agua</p>
       <a class="listen" href="https://www.youtube.com/watch?v=kjnJshd1B8A&amp;pp=ygUYa2FhdGF5cmFjYW1oaW5vcyBkZSBhZ3Vh">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
