@@ -2960,7 +2960,7 @@ Swinging from the edifice and landing in the palm of your hand</p>
       </ul>
       <p class="lyric">Adrenaline, GB, Joy, Dry Cleaning
 The Ten Commandments (Cyber ​​Brahma Version)</p>
-      <p class="review">5g puppy meme .png</p>
+      <p class="review"><img src="../../assets/img/memes/5gpuppy.jpg" alt="album cover"></p>
       <p class="review"><strong>Favorite Song: </strong>ao3g.v3n.ai2h</p>
       <a class="listen" href="https://www.youtube.com/watch?v=GvBkdDg4Hys&amp;list=OLAK5uy_lGNxWneFfTHM5ZhNLpTUoidBp98oHiCWc&amp;index=5&amp;pp=8AUB">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
