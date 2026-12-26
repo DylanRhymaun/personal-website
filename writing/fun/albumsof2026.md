@@ -1476,7 +1476,7 @@ I&#x27;m lost inside my camera</p>
 </article>
 <article class="album">
   <div class="card">
-    <img class="cover" src="https://pitchfork.com/reviews/albums/nia-archives-emotional-junglist/" alt="album cover">
+    <img class="cover" src="https://media.pitchfork.com/photos/6a5662b4e6d2f11cb5750ed8/1:1/w_450%2Cc_limit/26UMGIM39397.rgb%2520(1).jpg" alt="album cover">
     <div class="info">
       <header class="head">
         <div>
