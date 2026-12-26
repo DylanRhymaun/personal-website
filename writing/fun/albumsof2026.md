@@ -156,10 +156,10 @@ And what can be said about my 2026? On a personal front, I got my Master's degre
 An expected transition from there would be "And all that was demonstrated in the music that influenced me the most this year", but that's not the case at all. Despite so much change and successes, it feels like the most "nothing" year I have ever lived, and **that** is what is what I feel in regard to my relation to music in 2027. <br>
 I can't help but compare it to last year. With the exception of my top two albums of '26, I did not fall in love with any music this year as much as I did my top 7 of '25. That's somewhat to be expected, since 2025 was the first year I tried to make this website look presentable so I tried to take things more seriously than before, yet I remain a bit shocked by how little motivation I have to experience new music these days. Maybe it's just the part of the reality of getting older in a place you feel like you're growing out of; personal traditions start to lose their meaning. <br>
 Regardless, I was affected by more than a few albums on this list, even if I didn't fall in love with as many as I did last year. Here's to a brighter 2027 with more change and passion for human self expression. 
+<br>
+<br>
 
-<br>
-<br>
-##Stats and whatnot
+## Stats and whatnot
 I also recorded a lot of stats and variables about the albums and tried to find correlations both to check for any bias, and out of pure curiosity. Here are some random useless pieces of info:
 - **Gender**: 48% of albums were I identified as Women-led, 43% as male-led, 6% as equal, and 2% were from nonbinary artists. 
 - **Popularity**: I estimated 11% of albums were from complete unknowns, 40% were from "up-and comers", 21% were from artists known within their subgenres, 17% were A-listers, and 22% were from international superstars. I
