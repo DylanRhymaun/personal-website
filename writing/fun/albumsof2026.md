@@ -3103,7 +3103,7 @@ As a series of acts of subordination.</p>
 </article>
 <article class="album">
   <div class="card">
-    <img class="cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGYcu712T1jMShX-FDCDRlYRU68xODMK1QBGgeY5zOlA&amp;s" alt="album cover">
+    <img class="cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEZVS1nlLlnOFnXhZVsIGyIbmoqiQpgQcLv_l6VQOGOg&s=10" alt="album cover">
     <div class="info">
       <header class="head">
         <div>
