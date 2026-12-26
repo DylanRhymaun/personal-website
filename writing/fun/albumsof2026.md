@@ -741,9 +741,6 @@ Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still
       </header>
       <ul class="pills">
         <li>R&amp;B</li>
-        <li></li>
-        <li></li>
-        <li></li>
         <li>Album</li>
       </ul>
       <p class="lyric"></p>
@@ -911,7 +908,6 @@ It&#x27;s not a fantasy to live like the water does</p>
       </header>
       <ul class="pills">
         <li>HipHop</li>
-        <li></li>
         <li>USA</li>
         <li>English</li>
         <li>Albm</li>
@@ -944,7 +940,6 @@ I could go through every song on here and make similar critiques. It&#x27;s eith
       </header>
       <ul class="pills">
         <li>Electronic</li>
-        <li></li>
         <li>UK</li>
         <li>English</li>
         <li>Album</li>
@@ -1114,7 +1109,6 @@ And we can finally put our little group on a track</p>
       </header>
       <ul class="pills">
         <li>R&amp;B</li>
-        <li></li>
         <li>Ireland</li>
         <li>English</li>
         <li>Album</li>
@@ -1200,7 +1194,6 @@ You&#x27;re not the same as me</p>
       </header>
       <ul class="pills">
         <li>Electronic</li>
-        <li></li>
         <li>UK</li>
         <li>English</li>
         <li>Album</li>
@@ -1228,7 +1221,6 @@ You&#x27;re not the same as me</p>
       </header>
       <ul class="pills">
         <li>Electronic</li>
-        <li></li>
         <li>Australia</li>
         <li>English</li>
         <li>Album</li>
@@ -1286,7 +1278,6 @@ My friends are in love with American girls</p>
       </header>
       <ul class="pills">
         <li>Electronic</li>
-        <li></li>
         <li>USA</li>
         <li>Portugese</li>
         <li>Album</li>
@@ -1371,7 +1362,6 @@ Except sweetness</p>
       </header>
       <ul class="pills">
         <li>Electronic</li>
-        <li></li>
         <li>Norway</li>
         <li>English</li>
         <li>Album</li>
@@ -1546,7 +1536,6 @@ I need you findin&#x27; that explosion</p>
       </header>
       <ul class="pills">
         <li>Jazz</li>
-        <li></li>
         <li>UK</li>
         <li>N/A</li>
         <li>Album</li>
@@ -1664,7 +1653,6 @@ Overall, much of my praise is probably associated with my surprise that this was
       </header>
       <ul class="pills">
         <li>Pop</li>
-        <li></li>
         <li>USA</li>
         <li>English</li>
         <li>EP</li>
@@ -1750,7 +1738,6 @@ Even if I&#x27;m eatin&#x27; fast food, sleepin&#x27; at my dad&#x27;s place</p>
       </header>
       <ul class="pills">
         <li>Pop</li>
-        <li></li>
         <li>USA</li>
         <li>English</li>
         <li>Album</li>
@@ -1779,7 +1766,6 @@ I will change for you</p>
       </header>
       <ul class="pills">
         <li>Country</li>
-        <li></li>
         <li>USA</li>
         <li>English</li>
         <li>Album</li>
@@ -3271,9 +3257,7 @@ I know I don&#x27;t look like you yet, wanna be part of your world</p>
       <p class="lyric">As every act of violence against one woman creates an atmosphere of threat against all women, our actions contribute... to the development of an atmosphere of &quot;Resistance is possible&quot;</p>
       <p class="review">Heavy TW: This is an album about sexual violence and rape culture. &lt;br&gt;
 Like last year, I tried originally tried to balance my subjective take on each album with objective review scores, taking into account nuance, narrative, novelty, listenability, tracklist diversity, et cetera. I cannot and will not  do that with with this project, and moreso, it may cause me to throw out that objective rating system all together. &lt;br&gt;
-I have never in my life heard anything like this album. Every single element is drenched in dread, fury, and a desperate cry to be seen and heard. &lt;br&gt;
-I can&#x27;t talk about the specifics in terms of content at length because it&#x27;s (1) too upsetting and (2) worth hearing firsthand, but be prepared to have a reaction that will likely stick with you for at least a few days. &lt;br&gt;
-Utterly terrifying experience, would not recommend alas I must. And here I was thinking that nothing from 2026 would beat last year&#x27;s highlights. Had I heard this earlier in the year I would have much more trouble ranking projects because of how fruitless it proved comparison is.</p>
+I have never in my life heard anything like this album. Every single element is drenched in dread, fury, and a desperate cry to be seen and heard. &lt;br&gt; Had I heard this earlier in the year I would have much more trouble ranking projects because of how fruitless it proved comparison is.</p>
       <p class="review"><strong>Favorite Song: </strong>Rote Zora &quot;Resistance is Possible&quot; interview, June 1984.</p>
       <a class="listen" href="https://www.youtube.com/watch?v=6TiFlIIijPA">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
