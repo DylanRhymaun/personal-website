@@ -149,6 +149,8 @@ custom_css: albumsof2025.css
 # Some Thoughts on The Albums and EPs I Listened to in 2026
 <br>
 <br>
+<img src="../../assets/img/memes/musicjak.png" alt="Meme">
+
 ## Introduction
 So I've been doing this for close to 10 years now and last year was an anomoly in that I tried to be somewhat objective in my rankings of albums by assigning scores to certain aspects such as novelty and narrative. I started this year by doing the same thing, but more than a few albums from 2026 really challenged my willingness to continue doing so, and objectivity was slowly abandoned altogether by November. <br>
 Therefore I would call this less of my rankings and more "how much certain music influenced me this year". More accuratley - or cringeworthy - "the soundtrack to my year". <br>
@@ -2960,7 +2962,7 @@ Swinging from the edifice and landing in the palm of your hand</p>
       </ul>
       <p class="lyric">Adrenaline, GB, Joy, Dry Cleaning
 The Ten Commandments (Cyber ​​Brahma Version)</p>
-      <p class="review"><img src="../../assets/img/memes/5gpuppy.jpg" alt="album cover"></p>
+      <p class="review"><img src="../../assets/img/memes/5gpuppy.jpg" alt="meme"></p>
       <p class="review"><strong>Favorite Song: </strong>ao3g.v3n.ai2h</p>
       <a class="listen" href="https://www.youtube.com/watch?v=GvBkdDg4Hys&amp;list=OLAK5uy_lGNxWneFfTHM5ZhNLpTUoidBp98oHiCWc&amp;index=5&amp;pp=8AUB">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
@@ -3305,3 +3307,4 @@ I have never in my life heard anything like this album. Every single element is 
   <a href="https://www.dylanrhymaun.com/writing/fun/albumsof2025.html" target="_blank" style="text-decoration: underline;">Check out my top albums of 2025!</a><br>
   <a href="https://www.dylanrhymaun.com/writing/fun/albumsof2024.html" target="_blank" style="text-decoration: underline;">Or even my top albums of 2024!</a><br>
   <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="text-decoration: underline;">or 2023?</a>
+<img src="../../assets/img/memes/gamify.jpg" alt="Meme">
