@@ -1540,7 +1540,7 @@ I need you findin&#x27; that explosion</p>
         <li>N/A</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Instrumental</p>
+      <p class="lyric">[Instrumental]</p>
       <p class="review">It&#x27;s jazz. Not my favorite amongst her discography, but a worthy addition to it.</p>
       <p class="review"><strong>Favorite Song: </strong>Where Light Settles</p>
       <a class="listen" href="https://www.youtube.com/watch?v=8sfS_1zzeaA">
@@ -2262,7 +2262,7 @@ I&#x27;ll never prove you wrong</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric"></p>
+      <p class="lyric">I’ve been walking in the woods, and I see someone new</p>
       <p class="review">Really great little folk record, though slows down quite a bit towards the end with a more depressive tone.</p>
       <p class="review"><strong>Favorite Song: </strong>Monster</p>
       <a class="listen" href="https://www.youtube.com/watch?v=5cBspC3VQ-8">
