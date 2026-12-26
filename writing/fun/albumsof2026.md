@@ -3252,7 +3252,7 @@ I know I don&#x27;t look like you yet, wanna be part of your world</p>
 </article>
 <article class="album">
   <div class="card">
-    <img class="cover" src="https://f4.bcbits.com/img/a0848761897_2.jpg" alt="album cover">
+    <img class="cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1vyC2yKQnT97fWKQIS6IoGo4Llui_MlCu9E4SkqcMuA&s=10" alt="album cover">
     <div class="info">
       <header class="head">
         <div>
