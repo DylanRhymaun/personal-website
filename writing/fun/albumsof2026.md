@@ -3267,7 +3267,6 @@ I know I don&#x27;t look like you yet, wanna be part of your world</p>
         <li>Canada</li>
         <li>English</li>
         <li>Album</li>
-        <li>Is like... Honningbarna</li>
       </ul>
       <p class="lyric">As every act of violence against one woman creates an atmosphere of threat against all women, our actions contribute... to the development of an atmosphere of &quot;Resistance is possible&quot;</p>
       <p class="review">Heavy TW: This is an album about sexual violence and rape culture. &lt;br&gt;
