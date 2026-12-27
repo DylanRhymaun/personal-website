@@ -162,7 +162,7 @@ Regardless, I was affected by more than a few albums on this list, even if I did
 <br>
 
 ## Stats and whatnot
-- **Popularity**: I estimated 11% of albums were from complete unknowns, 40% were from "up-and comers", 21% were from artists known within their subgenres, 17% were A-listers, and 22% were from international superstars. I
+- **Popularity**: I estimated 11% of albums were from complete unknowns, 40% were from "up-and comers", 21% were from artists known within their subgenres, 17% were A-listers, and 22% were from international superstars. 
 <img src="../../assets/img/Graphs/2026pop.png" alt="Graph">
 - **Format**: I listened to 93 albums and 12 EPs. 
 - **Country of Origin**: Over half of the artists I listened to this year were American, with British artists following at 17% and Australia at 6%. It was a terrible year for Kpop but SK tied with Australia. Other one-offs included Sweden, Norway, Germany, Brazil, New Zealand, Slovakia, and Japan. 
