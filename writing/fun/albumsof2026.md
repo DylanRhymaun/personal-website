@@ -221,6 +221,34 @@ One final note: As with last year, I wrote almost all of this in a text editor w
 <!-- LIST GOES HERE -->
 <article class="album">
   <div class="card">
+    <img class="cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnmGP0PK8Ilxcp1Q5GboGghgVxYMelg8Qi29nkmO45qA&s=10" alt="album cover">
+    <div class="info">
+      <header class="head">
+        <div>
+          <p class="band">Ninajirachi</p>
+          <h2 class="title">I Love My Computer, All My Friends are Inside It</h2>
+        </div>
+        <p class="rank"><span>#</span>X</p>
+      </header>
+      <ul class="pills">
+        <li>Electronic</li>
+        <li>EDM</li>
+        <li>Australia</li>
+        <li>English</li>
+        <li>Album</li>
+      </ul>
+      <p class="lyric">J'ai envie de fuck mon ordinateur</p>
+      <p class="review">A remix album of what I consider to be the pinnacle of the genre.</p>
+      <p class="review"><strong>Favorite Song: </strong>Fuck Mon Ordinateur</p>
+      <a class="listen" href="https://www.youtube.com/watch?v=RZw2wH82KTQ&pp=ygUabmluYWppcmFjaGkgTW9uIE9yZGluYXRldXI%3D">
+        <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
+        Listen
+      </a>
+    </div>
+  </div>
+</article>
+<article class="album">
+  <div class="card">
     <img class="cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsBXLfpCT2k8BGTDWLHyAQIOkiCYKyq4z8jvpdSFvjPQ&amp;s=10" alt="album cover">
     <div class="info">
       <header class="head">
