@@ -3296,7 +3296,7 @@ I have never in my life heard anything like this album. Every single element is 
   </div>
 </article>
 <!-- LIST ENDS HERE -->
-
+<!-->
 <h2>My Pesonal "Vocalist of the Year" Ranking</h2>
 <ul>
   <li>10. </li>
@@ -3327,7 +3327,7 @@ I have never in my life heard anything like this album. Every single element is 
   <li> 3. </li>
   <li> 2. </li>
   <li> 1. </li>
-</ul>
+</ul>-->
 <br>
 
 
