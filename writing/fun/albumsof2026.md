@@ -146,7 +146,7 @@ custom_css: albumsof2025.css
 </style>
 
 <br>
-# Some Thoughts on The Albums and EPs I Listened to in 2026
+# Some Thoughts on the Albums and EPs I Listened to in 2026
 <br>
 <br>
 <img src="../../assets/img/memes/musicjak.png" alt="Meme">
