@@ -267,7 +267,7 @@ One final note: As with last year, I wrote almost all of this in a text editor w
       </ul>
       <p class="lyric">Finally I can see it
 These birds not meant to fly alone</p>
-      <p class="review">Covers.</p>
+      <p class="review">Covers of Turnstile's impeccable 2025 album.</p>
       <p class="review"><strong>Favorite Song: </strong>Birds (Slayyter Version)</p>
       <a class="listen" href="https://www.youtube.com/watch?v=XaMlVX668tI">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
