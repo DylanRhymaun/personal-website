@@ -322,7 +322,7 @@ These birds not meant to fly alone</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Hope you remember me, under the shade under the everreen</p>
+      <p class="lyric">Hope you remember me, under the shade under the evergreen</p>
       <p class="review">Didn&#x27;t spend enough time on it to form a strong enough opinion. Very &quot;in one ear and out the other&quot; music which doesn&#x27;t begin to achieve any hook their older work produced. There might be something important being said here, but I would fall asleep again trying to find it.</p>
       <p class="review"><strong>Favorite Song: </strong>Different Kind of Love</p>
       <a class="listen" href="https://www.youtube.com/watch?v=z0q7V9AasBI">
