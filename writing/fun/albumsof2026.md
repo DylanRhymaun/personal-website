@@ -213,7 +213,7 @@ Albums by:
 <br>
 <br>
 
-One final note: As with last year, I wrote almost all of this in a text editor which didn't have spell or grammar check, so if you see any mistakes, assume I'll correct them later. 
+One final note: As with last year, I wrote almost all of this in a text editor which didn't have spell or grammar check, so if you see any mistakes, assume I'll correct them later.
 <br>
 <br>
 <br>
