@@ -174,8 +174,8 @@ Favorite song: Lego Ring <br><br>
 
 <h2>6. Baby I'm the Wolf - Ha Vay</h2><br>
 <img class="cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi5Sc9pTB_XDZ55KrK_bbKx7JDIvL5jTYjQGBpmdamrA&s=10" alt="album cover"><br>
-	I’ve been conscious of listening to more women artists, but Baby I’m the Wolf is an album that made me realize I’m still not giving women in pop their due. Damn I love this record. 
-	Ha Vay, which means Summer Grace in their family’s dialect, is a new-ish singer songwriter from California whose song “Moon Girl” came up on my discover weekly when I was on a bike ride this Summer along Lake Champlain. I immediately had to put on the whole album and I was in awe of the tone and messages she curated. 
+	Damn I love this record. 
+	Ha Vay is a new-ish singer songwriter from California whose song “Moon Girl” came up on my discover weekly when I was on a bike ride this Summer along Lake Champlain. I immediately had to put on the whole album and I was in awe of the tone and messages she curated. 
 	This is primarily an album about love for the sake of love, and more specifically, love of nature. Ha Vay often both personifies and plays the role of mother Earth and ties nature motifs into almost every verse. There’s obvious occult and Kate Bush influences that she wears on her sleeve, and it’s intoxicating. 
 	Honestly, I think that summarizes the whole album for me. I loved it. That said, it definitely won’t hit as hard for some as it did for me - many people out there will see right through the wannabe witchyness and I get that. I think it’ll come across much differently if you listen to it in the Winter as well.  I guess you just had to be there. <br>
 Favorite song: Fragile<br><br>
