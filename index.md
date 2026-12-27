@@ -200,8 +200,8 @@ body {
       <h3>Blog</h3>
         <ul>
           <!--<li><a href="./writing/fun/favoriteAlbumsOAT.html">My Favorite Albums Spreadsheet</a></li>-->
-          <li><a href="./writing/fun/albumsof2026.html">Ranking every album and EP I listened to in 2026</a></li>   
-          <li><a href="./writing/fun/albumsof2025.html">Rating every album and EP I listened to in 2025</a></li>   
+          <li><a href="./writing/fun/albumsof2026.html">Ranking the 107 albums and EPs I listened to in 2026</a></li>   
+          <li><a href="./writing/fun/albumsof2025.html">Rating all 120 album and EP I listened to in 2025</a></li>   
           <li><a href="./writing/fun/albumsof2024.html">My 15 Favorite Albums of 2024</a></li>
           <li><a href="./writing/fun/songsof2024.html">My 20 favorite songs of 2024</a></li>
           <!--<li><a href="./writing/fun/othermusicof2024.html">Other Music I listened to in 2024</a></li>-->
