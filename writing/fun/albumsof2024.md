@@ -18,7 +18,7 @@ body {
 
 .cover {
 	display: block;
-	width: 600px;
+	width: 60%;
 }
 
 /* --- MOBILE SPECIFIC FIXES --- */
