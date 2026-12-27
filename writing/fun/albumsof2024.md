@@ -58,7 +58,7 @@ I think Taylor needs to work with new producers, amongst other self-examination.
 I would say that while I see these albums somewhat equally, Tyler had more range. That said, the highs of songs like “St. Chroma” and “Sticky” are directly undone by some of his worst songs ever like “Judge Judy”. Jesus christ I hate that song. <br><br>
 
 <h2>Honorable Mention: The Rise and Fall of a Midwest Princess - Chappell Roan</h2>
-<img class="cover" src="" alt="album cover"><br>
+<img class="cover" src="https://media.pitchfork.com/photos/64ff1676931354660ba71d8b/master/pass/Chappell-Roan-Princess.jpg" alt="album cover"><br>
 I'm the type to keep things limited to the year they came out in, but I seem to be the only one doing that for this album so I give in. If it actually came out in 2024, it would be top 10. <br>You're probably aware of how unprecedently good it is by now so I don't need to tell you what you already know. Here's to another 50 years of Chappell Roan having a chokehold on gen z.<br><br>
 
 
@@ -147,7 +147,7 @@ GNX is an album I will be returning to for years to come. Even though it’s not
 Favorite song: Reincarnated<br><br>
 
 <h2>10. Brat Remix - Charli xcx</h2><br>
-<img class="cover" src="" alt="album cover"><br>
+<img class="cover" src="https://i.scdn.co/image/ab67616d0000b273927ee510cae02a0334d3207c" alt="album cover"><br>
 	Upon review, the difference between albums in my top 10 versus 11-15+ is that the top 10 albums have a concept and message that is clear, understandable, and relatable to me in some way - checking all three boxes. I don’t think Brat on its own  is the best album ever made or as good as critics and audiences have been saying it is, but its influence and impact have made it more than just that - it’s deservingly deemed a phenomenon. Kamala is Brat. 
 	Anyways - the Brat Remix adds features to every song and changes their structures a bit. Any complaints I had with the original were fixed with this one. Downright incredible stuff. <br>
 Favorite song: Talk Talk w/ Troye Sivan<br><br>
