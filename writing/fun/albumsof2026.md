@@ -162,14 +162,12 @@ Regardless, I was affected by more than a few albums on this list, even if I did
 <br>
 
 ## Stats and whatnot
-I also recorded a lot of stats and variables about the albums and tried to find correlations both to check for any bias, and out of pure curiosity. Here are some random useless pieces of info:
-- **Gender**: 48% of albums were I identified as Women-led, 43% as male-led, 6% as equal, and 2% were from nonbinary artists. 
 - **Popularity**: I estimated 11% of albums were from complete unknowns, 40% were from "up-and comers", 21% were from artists known within their subgenres, 17% were A-listers, and 22% were from international superstars. I
+<img src="../../assets/img/graphs/2026pop.png" alt="Graph">
 - **Format**: I listened to 93 albums and 12 EPs. 
 - **Country of Origin**:
-- **Genre**: Pop was overwhelmingly the most popular genre at 38%. I listened to a ton more electronic music this year compared to last, though I attribute that to the rise of sleazepop which I may have  mislabelled as differing primary genres. Rock was close behind at 13%, though that may be because I combined punk into it. ADD MORE HERE. 
-- **Language**:  
-- **Repeat Artists**: 
+- **Genre**: Pop was overwhelmingly the most popular genre at 38%. I listened to a ton more electronic music this year compared to last, though I attribute that to the rise of sleazepop which I may have  mislabelled as differing primary genres. Rock was close behind at 13%, though that may be because I combined punk into it. 
+<img src="../../assets/img/mgraphs/2026genre.png" alt="Graph">
 <br>
 <br>
 
