@@ -144,20 +144,18 @@ custom_css: albumsof2025.css
   .listen svg { width: 2.2cqw; }
 }
  /*BUTTON TO SHOW/HIDE BOTTOM HALF*/
-.toggle { display: none; }
-
-.bottom-half { display: none; }
-.toggle:checked ~ .bottom-half { display: block; }
-
 .toggle-btn {
-  display: inline-block;
   padding: 0.6em 1.2em;
   border: 1px solid currentColor;
   border-radius: 6px;
+  background: none;
+  color: inherit;
   cursor: pointer;
 }
-.toggle-btn::before { content: "Show bottom 51"; }
-.toggle:checked + .toggle-btn::before { content: "Hide bottom 51"; }
+
+.bottom-half[hidden] {
+  display: none;
+}
 </style>
 
 <br>
@@ -220,8 +218,7 @@ Two final notes: (1) As with last year, I wrote almost all of this in a text edi
 <br>
 <br>
 
-<input type="checkbox" id="toggle-more" class="toggle">
-<label for="toggle-more" class="toggle-btn"></label>
+<button id="toggle-more" class="toggle-btn" aria-expanded="false" aria-controls="more">Show bottom 51</button>
 <br>
 <br>
 
@@ -3345,3 +3342,14 @@ I have never in my life heard anything like this album. Every single element is 
   <a href="https://www.dylanrhymaun.com/writing/fun/albumsof2024.html" target="_blank" style="text-decoration: underline;">Or even my top albums of 2024!</a><br>
   <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="text-decoration: underline;">or 2023?</a>
 <img src="../../assets/img/memes/gamify.jpg" alt="Meme">
+
+<script>
+  const btn = document.getElementById("toggle-more");
+  const more = document.getElementById("more");
+
+  btn.addEventListener("click", () => {
+    more.hidden = !more.hidden;
+    btn.setAttribute("aria-expanded", String(!more.hidden));
+    btn.textContent = more.hidden ? "Show the rest" : "Hide the rest";
+  });
+</script>
