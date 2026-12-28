@@ -200,7 +200,6 @@ Albums by:
 - Jane Remover
 - Jungle
 - Kneecap
-- Luci Gang
 - Madonna
 - MGNA Carta
 - Overmono
