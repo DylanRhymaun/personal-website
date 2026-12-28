@@ -222,6 +222,8 @@ Two final notes: (1) As with last year, I wrote almost all of this in a text edi
 
 <input type="checkbox" id="toggle-more" class="toggle">
 <label for="toggle-more" class="toggle-btn"></label>
+<br>
+<br>
 
 <div class="bottom-half">
 <!-- LIST GOES HERE -->
