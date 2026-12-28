@@ -156,8 +156,8 @@ custom_css: albumsof2025.css
   border-radius: 6px;
   cursor: pointer;
 }
-.toggle-btn::before { content: "Show the rest"; }
-.toggle:checked + .toggle-btn::before { content: "Hide the rest"; }
+.toggle-btn::before { content: "Show bottom 51"; }
+.toggle:checked + .toggle-btn::before { content: "Hide bottom 51"; }
 </style>
 
 <br>
