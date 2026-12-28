@@ -144,6 +144,20 @@ custom_css: albumsof2025.css
   .listen svg { width: 2.2cqw; }
 }
  /*BUTTON TO SHOW/HIDE BOTTOM HALF*/
+ .jump {
+  display: flex;
+  gap: 0.5em;
+  flex-wrap: wrap;
+}
+
+.jump button {
+  padding: 0.6em 1.2em;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
  </style>
 <br>
 # Some Thoughts on the Albums and EPs I Listened to in 2026
@@ -205,6 +219,24 @@ Two final notes: (1) As with last year, I wrote almost all of this in a text edi
 <br>
 <br>
 
+<nav class="jump">
+  <button data-rank="50">Jump to #50</button>
+  <button data-rank="25">Jump to #25</button>
+  <button data-rank="10">Jump to #10</button>
+</nav>
+
+<script>
+  document.querySelectorAll(".jump button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const target = [...document.querySelectorAll(".album .rank")].find(
+        el => el.textContent.replace("#", "").trim() === btn.dataset.rank
+      );
+      if (target) {
+        target.closest(".album").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+  });
+</script>
 <br>
 <br> 
 
