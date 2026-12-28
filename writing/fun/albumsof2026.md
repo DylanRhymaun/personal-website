@@ -228,7 +228,7 @@ Albums by:
 <br>
 <br> -->
 
-Two final notes: (1)As with last year, I wrote almost all of this in a text editor which didn't have spell or grammar check, so if you see any mistakes, assume I'll correct them later. (2) Despite this looking fresh as fuck, no AI was used excluding a couple instances of bug fixing. Shoot me. 
+Two final notes: (1) As with last year, I wrote almost all of this in a text editor which didn't have spell or grammar check, so if you see any mistakes, assume I'll correct them later. (2) Despite this looking fresh as fuck, no AI was used excluding a couple instances of bug fixing. Shoot me. 
 <br>
 <br>
 <br>
