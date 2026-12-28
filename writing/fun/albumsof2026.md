@@ -215,7 +215,7 @@ Albums by:
 
 <br>
 <br>
-
+<!--
 ## Other Artists I listened to this year
 - MJ Lenderman
 - EsDeeKid
@@ -226,7 +226,7 @@ Albums by:
 - H. Pruz
 - Samia
 <br>
-<br>
+<br> -->
 
 Two final notes: (1)As with last year, I wrote almost all of this in a text editor which didn't have spell or grammar check, so if you see any mistakes, assume I'll correct them later. (2) Despite this looking fresh as fuck, no AI was used excluding a couple instances of bug fixing. Shoot me. 
 <br>
