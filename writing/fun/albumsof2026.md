@@ -287,8 +287,7 @@ Two final notes: (1) As with last year, I wrote almost all of this in a text edi
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Finally I can see it
-These birds not meant to fly alone</p>
+      <p class="lyric">Finally I can see it - These birds not meant to fly alone</p>
       <p class="review">Covers of Turnstile's impeccable 2025 album.</p>
       <p class="review"><strong>Favorite Song: </strong>Birds (Slayyter Version)</p>
       <a class="listen" href="https://www.youtube.com/watch?v=XaMlVX668tI">
@@ -486,7 +485,7 @@ These birds not meant to fly alone</p>
         <li>Album</li>
       </ul>
       <p class="lyric">N/A</p>
-      <p class="review">My fault for giving them a chance. &quot;Swim&quot; is decent enough though, and having one good song is more than I can say about the prior albums. &lt;br&gt;
+      <p class="review">My fault for giving them a chance. &quot;Swim&quot; is decent enough though, and having one good song is more than I can say about the prior albums. <br>
 As a side, it&#x27;s a real shame everyone in BTS is obligated to go along with... whatever they do right. I still haven&#x27;t figured out what that is in terms of why audiences love them. I do really enjoy the solo work of RM and Suga though, hence why I gave this an honest shot in the first place despite hating much of what I&#x27;ve heard from the collective in the past.</p>
       <p class="review"><strong>Favorite Song: </strong>Swim</p>
       <a class="listen" href="https://www.youtube.com/watch?v=b4iVv91Z6lY">
