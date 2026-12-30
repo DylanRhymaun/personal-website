@@ -1175,7 +1175,7 @@ And we can finally put our little group on a track</p>
 </article>
 <article class="album">
   <div class="card">
-    <img class="cover" src="https://static.wikia.nocookie.net/illit/images/d/da/BREAK_EVEN_digital_cover.jpg/revision/latest/scale-to-width-down/1000?cb=20261026131406" alt="album cover">
+    <img class="cover" src="https://vinylfrontierrecords.com/cdn/shop/files/7138432614472-cover.jpg?v=1795355861" alt="album cover">
     <div class="info">
       <header class="head">
         <div>
