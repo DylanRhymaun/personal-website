@@ -514,7 +514,7 @@ As a side, it&#x27;s a real shame everyone in BTS is obligated to go along with.
         <li>Album</li>
       </ul>
       <p class="lyric">N/A</p>
-      <p class="review">BOOOOOOOOO&lt;br&gt;
+      <p class="review">BOOOOOOOOO!
 Bro needs to get a new schtick.&quot;Past Won&#x27;t Leave My Bed&quot; is still pretty decent (along with its stellar music video) but the album as a whole feels so overdone in the context of his previous work.</p>
       <p class="review"><strong>Favorite Song: </strong>Past Won&#x27;t Leave My Bed</p>
       <a class="listen" href="https://www.youtube.com/watch?v=acA8Rr3gEco">
@@ -1175,7 +1175,7 @@ And we can finally put our little group on a track</p>
 </article>
 <article class="album">
   <div class="card">
-    <img class="cover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3sWZHD9vNQrOvo7_oZq9c1fYNGOuSKY8U92c9ecq_sg&amp;s=10" alt="album cover">
+    <img class="cover" src="https://static.wikia.nocookie.net/illit/images/d/da/BREAK_EVEN_digital_cover.jpg/revision/latest/scale-to-width-down/1000?cb=20261026131406" alt="album cover">
     <div class="info">
       <header class="head">
         <div>
@@ -1220,8 +1220,7 @@ I hate you more, more, more</p>
         <li>English</li>
         <li>Mixtape</li>
       </ul>
-      <p class="lyric">So when I tell you that I think you&#x27;re a parasite too
-You&#x27;re not the same as me</p>
+      <p class="lyric">So when I tell you that I think you&#x27;re a parasite too, you&#x27;re not the same as me</p>
       <p class="review">(Mostly) Throwaways for a good cause. There&#x27;s a couple gems in the mix though.</p>
       <p class="review"><strong>Favorite Song: </strong>Parasite</p>
       <a class="listen" href="https://www.youtube.com/watch?v=43SEZbjSkF8&amp;pp=ygUYcGFyYXNpdGUgZW5nbGlzaCB0ZWFjaGVy">
@@ -1299,13 +1298,11 @@ It&#x27;s piercing me, the hours going on and on</p>
       </header>
       <ul class="pills">
         <li>Pop</li>
-        <li>Pop</li>
         <li>UK</li>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">&quot;I&#x27;ve known you for ages,&quot; it&#x27;s all that I&#x27;ve heard
-My friends are in love with American girls</p>
+      <p class="lyric">&quot;I&#x27;ve known you for ages,&quot; it&#x27;s all that I&#x27;ve heard; my friends are in love with American girls</p>
       <p class="review">I&#x27;d go as far as to call it &quot;good&quot;, but I can&#x27;t help but feel like Harry needs to spread his wings more genre-wise if he wants to be the artist that he clearly seeks to become.</p>
       <p class="review"><strong>Favorite Song: </strong>American Girl</p>
       <a class="listen" href="https://www.youtube.com/watch?v=o6jQo3-iCao">
@@ -1388,8 +1385,7 @@ My friends are in love with American girls</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">And there is nothing to see here
-Except sweetness</p>
+      <p class="lyric">And there is nothing to see here except sweetness</p>
       <p class="review">Amazing, unique voice, but ran out of steam towards the end. Still a couple of great singles off this though.</p>
       <p class="review"><strong>Favorite Song: </strong>Blood</p>
       <a class="listen" href="https://www.youtube.com/watch?v=CMpGlmD3GaU">
@@ -1646,8 +1642,7 @@ I need you findin&#x27; that explosion</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Deep in the woods I feel the hum of the city
-It&#x27;s my birthday I want to feel pretty</p>
+      <p class="lyric">Deep in the woods I feel the hum of the city, it&#x27;s my birthday I want to feel pretty</p>
       <p class="review">Jess&#x27;s last album &quot;Time Aint Accidental&quot; was a real lightning in a bottle moment for me, so this was up there with Fontaines D.C. for my most anticipated album of the year. 
 It&#x27;s fine. Doesn&#x27;t hit as much or have as many standout tracks as her last two records, but far from an unpleasant or unmemorable experience. She&#x27;s just so lovely.</p>
       <p class="review"><strong>Favorite Song: </strong></p>
@@ -1676,8 +1671,7 @@ It&#x27;s fine. Doesn&#x27;t hit as much or have as many standout tracks as her 
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">26 was the blueprint, yeah, it made me 
-Old dog with some new tricks, atta baby</p>
+      <p class="lyric">26 was the blueprint, yeah, it made me. Old dog with some new tricks, atta baby</p>
       <p class="review">A mild gamble and a huge undertaking that pays off. 
 I liked J. Cole back in the day, but didn&#x27;t listen to him much post 2018&#x27;s K.O.D., and for me, his legacy was slightly, but notably damaged by his embarrasing Kendrick diss during 2024&#x27;s A list rap beef of which he went as far as to remove from his catalog and apologize for. So if you told me that a nearly TWO HOUR long J. Cole album would turn out not only good, but great, I wouldn&#x27;t believe you. 
 The marketting around this album has been strange. His first solid project since the now deleted &quot;Might Delete Later&quot; mixtape in 2024, Cole made it clear it would be his last. In doing so, he set a high bar for himself that I can&#x27;t believe he met. However, at the end of the day it&#x27;s still a J Cole album, filled with heady bars and 90s throwbacks. It doesn&#x27;t feel very fresh. Furthermore, while I enjoyed the first listen a lot, I didn&#x27;t feel obligated to listen to it in full again. 
@@ -1848,8 +1842,7 @@ I will change for you</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Turn this ocean liner around, towards the sun
-Full steam ahead to the ramp that took me months to build and set up</p>
+      <p class="lyric">Turn this ocean liner around, towards the sun; Full steam ahead to the ramp that took me months to build and set up</p>
       <p class="review">If you know the song &quot;Left Hand Free&quot; by Alt J, this is like the album version of that song. While it&#x27;s probably my least favorite Alt J song, it is somehow their most popular, and fleshing out the faux-western americana sound into a full album gave it enough room to breath.</p>
       <p class="review"><strong>Favorite Song: </strong>Brush me Like a Horse</p>
       <a class="listen" href="https://www.youtube.com/watch?v=cI6tjXBkf6c">
@@ -1907,8 +1900,7 @@ Think about being familiar.</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">I know it hurts your heart
-But if it wasn&#x27;t strong would it beat so hard?</p>
+      <p class="lyric">I know it hurts your heart but if it wasn&#x27;t strong would it beat so hard?</p>
       <p class="review">Kinda wanted it to be more but it&#x27;s still very well above par while also taking some artistic risks that make it distinct in his discography.</p>
       <p class="review"><strong>Favorite Song: </strong>French Exit</p>
       <a class="listen" href="https://www.youtube.com/watch?v=25A5Y0_qHCc">
@@ -1994,8 +1986,7 @@ All in, I&#x27;m an open house</p>
         <li>English</li>
         <li>EP</li>
       </ul>
-      <p class="lyric">Like satellites and we never get older
-Next life, I&#x27;ma pull you way closer</p>
+      <p class="lyric">Like satellites and we never get older, next life, I&#x27;ma pull you way closer</p>
       <p class="review">Classic early-mid 2010s EDM. A welcome throwback without feeling pieced together or inauthentic.</p>
       <p class="review"><strong>Favorite Song: </strong>Afterlife</p>
       <a class="listen" href="https://www.youtube.com/watch?v=AEEesEP14a0">
@@ -2023,8 +2014,7 @@ Next life, I&#x27;ma pull you way closer</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Hold me to the light
-I believe the words you say, you can&#x27;t change my mind</p>
+      <p class="lyric">Hold me to the light, I believe the words you say, you can&#x27;t change my mind</p>
       <p class="review">Corny as hell on occasion but somehow one of my most listened to albums of 2026.</p>
       <p class="review"><strong>Favorite Song: </strong>Hold Me to the Light</p>
       <a class="listen" href="https://www.youtube.com/watch?v=QOOt_37_fHI&amp;pp=ygUlaG9sZCBtZSB0byB0aGUgbGlnaHQgY2FybHkgcmFlIGplcHNlbg%3D%3D">
@@ -2052,7 +2042,7 @@ I believe the words you say, you can&#x27;t change my mind</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">I don&#x27;t wanna talk, wanna sing, wanna speak to you
+      <p class="lyric">I don&#x27;t wanna talk, wanna sing, wanna speak to you.
 Take me in the back and show me just how much I mean to you</p>
       <p class="review">Despite not listening to his last album, I&#x27;ve been a fan of Gus since his first release in 2016, and it&#x27;s been cool to see his evolution from bedroom indie pop to whatever this is. In short, this album has some banger moments and more than enough variety in the tracklist to keep you awake and entertained. Great features too.</p>
       <p class="review"><strong>Favorite Song: </strong>Sweet Tooth</p>
@@ -2081,7 +2071,7 @@ Take me in the back and show me just how much I mean to you</p>
         <li>English</li>
         <li>EP</li>
       </ul>
-      <p class="lyric">Waste your time, I take my time
+      <p class="lyric">Waste your time, I take my time. 
 Spending time, To kill your time</p>
       <p class="review">Really beautiful EP from some hometown heroes.</p>
       <p class="review"><strong>Favorite Song: </strong>GBTC</p>
@@ -2110,8 +2100,8 @@ Spending time, To kill your time</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Still don&#x27;t know her name
-Dancing is her weakness, weakness I adore</p>
+      <p class="lyric">Still don&#x27;t know her name; 
+dancing is her weakness, weakness I adore</p>
       <p class="review">Fresh and also somehow classic pop. Very &quot;back to roots&quot; while also sounding new. For that same reason, I unfortunately don&#x27;t give the album the credit it deserves when thinking back on it. It takes risks, it&#x27;s catchy as hell, and there are little to no bland moments on it. Perhaps it just needs a bit stronger of a narrative hook. Regardless, banger album.</p>
       <p class="review"><strong>Favorite Song: </strong>Make Believe</p>
       <a class="listen" href="https://www.youtube.com/watch?v=Nzs4qswccqM">
@@ -2140,7 +2130,7 @@ Dancing is her weakness, weakness I adore</p>
         <li>Album</li>
       </ul>
       <p class="lyric">So much pressure to appear
-Just like them</p>
+just like them</p>
       <p class="review">Good raps.</p>
       <p class="review"><strong>Favorite Song: </strong>Pressha</p>
       <a class="listen" href="https://www.youtube.com/watch?v=Wr0e0zCwUB0">
@@ -2197,7 +2187,7 @@ Childbirth was scary enough to me. Eartheater&#x27;s depiction of it and what pr
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">I used to feel it burn, it used to seem absurd
+      <p class="lyric">I used to feel it burn, it used to seem absurd.
 The hate inside yourself, I loved the pain I heard</p>
       <p class="review">I like these guys. They&#x27;re somehow always able to inject a ton of swing into their music in a way that a lot of other small artists are unable to.</p>
       <p class="review"><strong>Favorite Song: </strong>Bobinov</p>
@@ -2255,8 +2245,8 @@ I guess I didn&#x27;t care</p>
         <li>English</li>
         <li>EP</li>
       </ul>
-      <p class="lyric">Love is not enough after all
-Love is just a man I used to call</p>
+      <p class="lyric">Love is not enough after all- 
+love is just a man I used to call</p>
       <p class="review">I loved her 2024 album and this feels like a welcome, more refined, and more mature addition to it.</p>
       <p class="review"><strong>Favorite Song: </strong>After All</p>
       <a class="listen" href="https://www.youtube.com/watch?v=9uMUSOxwy2A&amp;pp=ygUXc2FyYWgga2luc2xleSBhZnRlciBhbGw%3D">
@@ -2284,8 +2274,8 @@ Love is just a man I used to call</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">You&#x27;re always my reminder
-I&#x27;ll never prove you wrong</p>
+      <p class="lyric">You&#x27;re always my reminder.
+I&#x27;ll never prove you wrong.</p>
       <p class="review">Shocker - sarcastically since it&#x27;s Charli XCX but also not because this was FOR A MOVIE.</p>
       <p class="review"><strong>Favorite Song: </strong>Chains of Love</p>
       <a class="listen" href="https://www.youtube.com/watch?v=tG1HKY6Jwas">
@@ -2342,7 +2332,7 @@ I&#x27;ll never prove you wrong</p>
         <li>Album</li>
         <li>Is like... 100 Gecs, Katamari Damacy</li>
       </ul>
-      <p class="lyric">Pass out under the lamp, change plans
+      <p class="lyric">Pass out under the lamp, change plans.
 Finish free drinks concisely, concisely, concisely, concisely</p>
       <p class="review">I&#x27;m pretty sure whoever made this album took 5 years to do it and also belongs in an insane asylum.</p>
       <p class="review"><strong>Favorite Song: </strong>Amazing Grace // genie with alcohol addiction abets to collaborate @ the campaign fundraiser .. Falling Madly in Love</p>
@@ -2400,8 +2390,8 @@ I got turned on in the dark, I was so far gone in the dark</p>
         <li>N/A</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">N/A</p>
-      <p class="review">&quot;German idea of a joke: what if the prog rock band which plays very difficult music we have one playing triangle which is not so difficult&quot;&lt;br&gt; That tweet doesn&#x27;t have much to do with the record but I can&#x27;t help but bring it up anytime I think of this album. Shit&#x27;s crazy intriguing.</p>
+      <p class="lyric">Instrumental</p>
+      <p class="review">&quot;German idea of a joke: what if the prog rock band which plays very difficult music we have one playing triangle which is not so difficult". That tweet doesn&#x27;t have much to do with the record but I can&#x27;t help but bring it up anytime I think of this album. Shit&#x27;s crazy intriguing.</p>
       <p class="review"><strong>Favorite Song: </strong>Fabienk</p>
       <a class="listen" href="https://www.youtube.com/watch?v=pRgHYWOtqqc">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
@@ -2526,7 +2516,7 @@ nobody in your life tell you the shit that I&#x27;m on</p>
 </article>
 <article class="album">
   <div class="card">
-    <img class="cover" src="https://media.pitchfork.com/photos/6a7f252f84348e8cbb2b41ac/1:1/w_320,c_limit/Troye%20Sivan%20She&#x27;s%20the%20Best.jpg" alt="album cover">
+    <img class="cover" src="https://images.genius.com/e75828776091f38a94a2ab46346cdc33.1000x1000x1.png" alt="album cover">
     <div class="info">
       <header class="head">
         <div>
@@ -2629,7 +2619,7 @@ I&#x27;ll never run out I&#x27;ll walk, just watch.</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">More abuse than an Adderall
+      <p class="lyric">More abuse than an Adderall.
 Shit, I&#x27;m sorry, didn&#x27;t realise I called</p>
       <p class="review">Solid, and more importantly, a distinct follow up to their killer 2024 record, yet much darker and less of an easy listen then I would have liked.</p>
       <p class="review"><strong>Favorite Song: </strong>Tongue</p>
@@ -2716,7 +2706,7 @@ there will be happier times ahead</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Tennessee heat got me under a spell
+      <p class="lyric">Tennessee heat got me under a spell,
 Lie like a dog, but you treat me so well</p>
       <p class="review"></p>
       <p class="review"><strong>Favorite Song: </strong>Obviously Desperate</p>
@@ -2745,7 +2735,7 @@ Lie like a dog, but you treat me so well</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Mm-mm-mm, his face is so androgynous
+      <p class="lyric">Mm-mm-mm, his face is so androgynous.
 We kinda look alike</p>
       <p class="review">This chick almost got stuck with Katseye?</p>
       <p class="review"><strong>Favorite Song: </strong>Nicole Kidman</p>
@@ -2805,7 +2795,7 @@ No, there&#x27;s no knowing where he go</p>
         <li>Album</li>
         <li>Is like... Clairo</li>
       </ul>
-      <p class="lyric">At least we&#x27;re connected
+      <p class="lyric">At least we&#x27;re connected;
 like a pylon on an open road</p>
       <p class="review">A nice change of pace for Bea with a lot of great lyricisim throughout!</p>
       <p class="review"><strong>Favorite Song: </strong>Pylon</p>
@@ -2834,7 +2824,7 @@ like a pylon on an open road</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">A third country arises in a dream
+      <p class="lyric">A third country arises in a dream.
 Where bullets are precious things only fit for the skulls of men who profit from this suffering</p>
       <p class="review">Another &quot;rock album depicting the end of the world&quot;, but distinct in its ability to infect the listener with such vivid imagery - both astonishingly beautiful and devastating.</p>
       <p class="review"><strong>Favorite Song: </strong>Sounds we Cannot Hear</p>
@@ -2892,7 +2882,7 @@ so of course they&#x27;re gonna fucking hear this</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">They are dead, they are gone
+      <p class="lyric">They are dead, they are gone,
 noone last forever</p>
       <p class="review">A very fitting tweet I saw about this album is that Charlie made this to scare off the half of her fanbase who couldn&#x27;t hang.</p>
       <p class="review"><strong>Favorite Song: </strong>2007</p>
@@ -2980,7 +2970,7 @@ noone last forever</p>
         <li>Album</li>
         <li>Is like... Tems</li>
       </ul>
-      <p class="lyric">Maybe I could be your superhero, set it off in the end
+      <p class="lyric">Maybe I could be your superhero, set it off in the end.
 Swinging from the edifice and landing in the palm of your hand</p>
       <p class="review"></p>
       <p class="review"><strong>Favorite Song: </strong>Delicate Roots</p>
@@ -3009,7 +2999,7 @@ Swinging from the edifice and landing in the palm of your hand</p>
         <li>Mandarin</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Adrenaline, GB, Joy, Dry Cleaning
+      <p class="lyric">Adrenaline, GB, Joy, Dry Cleaning,
 The Ten Commandments (Cyber ​​Brahma Version)</p>
       <p class="review"><img src="../../assets/img/memes/5gpuppy.jpg" alt="meme"></p>
       <p class="review"><strong>Favorite Song: </strong>ao3g.v3n.ai2h</p>
@@ -3039,7 +3029,7 @@ The Ten Commandments (Cyber ​​Brahma Version)</p>
         <li>Album</li>
         <li>Is like... Death Grips</li>
       </ul>
-      <p class="lyric">Down right lunacy, down right lunacy
+      <p class="lyric">Down right lunacy, down right lunacy- 
 had a good time, what it do to me</p>
       <p class="review">“The history of all hitherto existing society is the history of class struggles. Freeman and slave, patrician and plebeian, lord and serf, guildmaster and journeyman, in a word, oppressor and oppressed, stood in constant opposition to one another, carried on an uninterrupted, now hidden, now open fight, that each time ended, either in the revolutionary reconstitution of society at large, or in the common ruin of the contending classes.”</p>
       <p class="review"><strong>Favorite Song: </strong>Life Keeps Going</p>
@@ -3098,8 +3088,8 @@ A river without a name.</p>
         <li>English</li>
         <li>Album</li>
       </ul>
-      <p class="lyric">Hard to think that you whole life can pass
-As a series of acts of subordination.</p>
+      <p class="lyric">Hard to think that you whole life can pass 
+as a series of acts of subordination.</p>
       <p class="review">Of all the albums to soundtrack the end of the world, this is the most moving one I listened to.</p>
       <p class="review"><strong>Favorite Song: </strong>PEN I S MALL</p>
       <a class="listen" href="https://www.youtube.com/watch?v=KbNjkexjl9E">
@@ -3158,7 +3148,7 @@ As a series of acts of subordination.</p>
         <li>Is like... Troye Sivan</li>
       </ul>
       <p class="lyric">Don&#x27;t fall in love with a popstar</p>
-      <p class="review"></p>
+      <p class="review">I might!</p>
       <p class="review"><strong>Favorite Song: </strong>Crash Out</p>
       <a class="listen" href="https://www.youtube.com/watch?v=w24EE2ns2UM">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
@@ -3188,7 +3178,7 @@ As a series of acts of subordination.</p>
       </ul>
       <p class="lyric">I kinda hate you but
 It doesn&#x27;t matter, let me dance</p>
-      <p class="review"></p>
+      <p class="review">Just listen to this shit.</p>
       <p class="review"><strong>Favorite Song: </strong>Brittany Murphy</p>
       <a class="listen" href="https://www.youtube.com/watch?v=TZCE6PfaUWA">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
@@ -3218,7 +3208,7 @@ It doesn&#x27;t matter, let me dance</p>
       </ul>
       <p class="lyric">When I start catastrophizing, I call you to stem the rising
 Ache of living, fear of dying, &quot;they&#x27;re the same!&quot; says fate while sighing</p>
-      <p class="review"></p>
+      <p class="review">Kind of music that makes you go "yeah!"</p>
       <p class="review"><strong>Favorite Song: </strong>The Hand</p>
       <a class="listen" href="https://www.youtube.com/watch?v=a2jGt3VMlcM">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
@@ -3246,8 +3236,8 @@ Ache of living, fear of dying, &quot;they&#x27;re the same!&quot; says fate whil
         <li>Album</li>
         <li>Is like... Bruce Springsteen</li>
       </ul>
-      <p class="lyric">Some fit the mold like a book on the shelf
-Some are hardwired for something else</p>
+      <p class="lyric">Some fit the mold like a book on the shelf, 
+some are hardwired for something else</p>
       <p class="review">Never been much of a fan of The Killers but I gave this a chance and I&#x27;m glad I did. Sitting on the beach watching the sunset as the album closed with such a crescendo final track was such an experience. Beautifully heartfelt throughout.</p>
       <p class="review"><strong>Favorite Song: </strong>Angel</p>
       <a class="listen" href="https://www.youtube.com/watch?v=jqjaHOfjUPU&amp;pp=ygUVYW5nZWwgYnJhbmRvbiBmbG93ZXJz">
@@ -3276,7 +3266,7 @@ Some are hardwired for something else</p>
         <li>Album</li>
         <li>Is like... 2Hollis, Jane Remover, Ninajirachi, Daine</li>
       </ul>
-      <p class="lyric">Because I&#x27;m all up in my head, I&#x27;m an American girl
+      <p class="lyric">Because I&#x27;m all up in my head, I&#x27;m an American girl.
 I know I don&#x27;t look like you yet, wanna be part of your world</p>
       <p class="review">Doesn&#x27;t push the envelope much, yet is utterly perfect in what it tries to be while communicating so much self and story in a concise and focused package. Easily my most listened to album of the year.</p>
       <p class="review"><strong>Favorite Song: </strong>Look Up</p>
@@ -3306,9 +3296,13 @@ I know I don&#x27;t look like you yet, wanna be part of your world</p>
         <li>Album</li>
       </ul>
       <p class="lyric">As every act of violence against one woman creates an atmosphere of threat against all women, our actions contribute... to the development of an atmosphere of &quot;Resistance is possible&quot;</p>
-      <p class="review">Heavy TW: This is an album about sexual violence and rape culture. &lt;br&gt;
-Like last year, I tried originally tried to balance my subjective take on each album with objective review scores, taking into account nuance, narrative, novelty, listenability, tracklist diversity, et cetera. I cannot and will not  do that with with this project, and moreso, it may cause me to throw out that objective rating system all together. &lt;br&gt;
-I have never in my life heard anything like this album. Every single element is drenched in dread, fury, and a desperate cry to be seen and heard. &lt;br&gt; Had I heard this earlier in the year I would have much more trouble ranking projects because of how fruitless it proved comparison is.</p>
+      <p class="review">Heavy TW: This is an album about sexual violence and rape culture.
+
+Like last year, I tried originally tried to balance my subjective take on each album with objective review scores, taking into account nuance, narrative, novelty, listenability, tracklist diversity, et cetera. I cannot and will not  do that with with this project, and moreso, it may caused me to throw out that objective rating system all together. This album is one that makes comparison fruitless. 
+
+I have never in my life heard anything like this album. Every single element is drenched in dread, fury, and a desperate cry to be seen and heard for the sake of a better world. 50% of it is spoken word recordings from feminist authors and the other half is the hardest hitting, most personal, real, and visceral rock I've ever heard. you cannot escape the feelings Singer Taylor Zantingh is sharing. 
+
+Deeply unenjoyable experience that I cannot recommend enough. I cannot stop listening to many of the tracks despite the pain they evoke, and even moreso, I find them impossible to not listen to in full. </p>
       <p class="review"><strong>Favorite Song: </strong>Rote Zora &quot;Resistance is Possible&quot; interview, June 1984.</p>
       <a class="listen" href="https://www.youtube.com/watch?v=6TiFlIIijPA">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
