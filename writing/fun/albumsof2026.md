@@ -3300,7 +3300,7 @@ I know I don&#x27;t look like you yet, wanna be part of your world</p>
 
 Like last year, I tried originally tried to balance my subjective take on each album with objective review scores, taking into account nuance, narrative, novelty, listenability, tracklist diversity, et cetera. I cannot and will not  do that with with this project, and moreso, it may caused me to throw out that objective rating system all together. This album is one that makes comparison fruitless. 
 
-I have never in my life heard anything like this album. Every single element is drenched in dread, fury, and a desperate cry to be seen and heard for the sake of a better world. 50% of it is spoken word recordings from feminist authors and the other half is the hardest hitting, most personal, real, and visceral rock I've ever heard. you cannot escape the feelings Singer Taylor Zantingh is sharing. 
+I have never in my life heard anything like it. Every single element is drenched in dread, fury, and a desperate cry to be seen and heard for the sake of a better world. 50% of it is spoken word recordings from feminist authors and the other half is the hardest hitting, most personal, real, and visceral rock I've ever heard. you cannot escape the feelings Singer Taylor Zantingh is sharing. 
 
 Deeply unenjoyable experience that I cannot recommend enough. I cannot stop listening to many of the tracks despite the pain they evoke, and even moreso, I find them impossible to not listen to in full. </p>
       <p class="review"><strong>Favorite Song: </strong>Rote Zora &quot;Resistance is Possible&quot; interview, June 1984.</p>
