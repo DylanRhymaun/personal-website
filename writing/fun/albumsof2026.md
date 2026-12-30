@@ -2142,7 +2142,7 @@ just like them</p>
 </article>
 <article class="album">
   <div class="card">
-    <img class="cover" src="https://f4.bcbits.com/img/a0129665922_2.jpg" alt="album cover">
+    <img class="cover" src="https://f4.bcbits.com/img/a0129665922_10.jpg" alt="album cover">
     <div class="info">
       <header class="head">
         <div>
@@ -2866,7 +2866,7 @@ so of course they&#x27;re gonna fucking hear this</p>
 </article>
 <article class="album">
   <div class="card">
-    <img class="cover" src="https://thumb.wikimedia.org/wikipedia/en/thumb/0/0e/Music%2C_Fashion%2C_Film_by_Charli_XCX.jpeg/250px-Music%2C_Fashion%2C_Film_by_Charli_XCX.jpeg?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" alt="album cover">
+    <img class="cover" src="https://cdn.sonemic.net/i/1200/s/4ca875205a12f916fde6a8e23af55676/14773410" alt="album cover">
     <div class="info">
       <header class="head">
         <div>
@@ -3090,8 +3090,8 @@ A river without a name.</p>
       </ul>
       <p class="lyric">Hard to think that you whole life can pass 
 as a series of acts of subordination.</p>
-      <p class="review">Of all the albums to soundtrack the end of the world, this is the most moving one I listened to.</p>
-      <p class="review"><strong>Favorite Song: </strong>PEN I S MALL</p>
+      <p class="review">Of all the albums to soundtrack the end of the world that I've listened to, this is easily the most diverse, and weirdly .</p>
+      <p class="review"><strong>Favorite Song: </strong>Intruder</p>
       <a class="listen" href="https://www.youtube.com/watch?v=KbNjkexjl9E">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
         Listen
@@ -3148,7 +3148,7 @@ as a series of acts of subordination.</p>
         <li>Is like... Troye Sivan</li>
       </ul>
       <p class="lyric">Don&#x27;t fall in love with a popstar</p>
-      <p class="review">I might!</p>
+      <p class="review">I might.</p>
       <p class="review"><strong>Favorite Song: </strong>Crash Out</p>
       <a class="listen" href="https://www.youtube.com/watch?v=w24EE2ns2UM">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
@@ -3178,7 +3178,7 @@ as a series of acts of subordination.</p>
       </ul>
       <p class="lyric">I kinda hate you but
 It doesn&#x27;t matter, let me dance</p>
-      <p class="review">Just listen to this shit.</p>
+      <p class="review">Just listen to this stuff man.</p>
       <p class="review"><strong>Favorite Song: </strong>Brittany Murphy</p>
       <a class="listen" href="https://www.youtube.com/watch?v=TZCE6PfaUWA">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
