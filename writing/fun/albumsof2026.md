@@ -165,8 +165,8 @@ custom_css: albumsof2025.css
 <br>
 <img src="../../assets/img/memes/musicjak.png" alt="Meme">
 
-<h2 style="color: white; font-size: 4px">Introduction</h2>
-<p style="color: white; font-size: 2px;">So I've been doing this for close to 10 years now and last year was an anomoly in that I tried to be somewhat objective in my rankings of albums by assigning scores to certain aspects such including novelty, narrative, etc. I started this year by doing the same thing, but more than a few albums from 2026 really challenged my willingness to continue doing so, and objectivity was slowly abandoned altogether by November. <br>
+<h2 style="color: grey; font-size: 11px">Introduction</h2>
+<p style="color: grey; font-size: 9px;">So I've been doing this for close to 10 years now and last year was an anomoly in that I tried to be somewhat objective in my rankings of albums by assigning scores to certain aspects such including novelty, narrative, etc. I started this year by doing the same thing, but more than a few albums from 2026 really challenged my willingness to continue doing so, and objectivity was slowly abandoned altogether by November. <br>
 Therefore I would call this less of my rankings and more "how much certain music influenced me this year". More accuratley - or cringeworthy - "the soundtrack to my year". <br>
 And what can be said about my 2026? On a personal front, I got my Master's degree, started living alone for the first time, I had an unholy amount of anxiety about letting life leave me behind, had a few job interviews, and attended more than a few funerals. I feel like it was a big growth year for me where I matured much more than in years prior, yet with that came a loss of some intangible aspect of what made me who I am. Still figuring that one out. <br>
 An expected transition from there would be "And all that was demonstrated in the music that influenced me the most this year", but that's not the case at all. Despite so much change and successes, it feels like the most "nothing" year I have ever lived, and **that** is what is what I feel in regard to my relation to music in 2027. <br>
