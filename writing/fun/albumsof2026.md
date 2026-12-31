@@ -3090,7 +3090,7 @@ A river without a name.</p>
       </ul>
       <p class="lyric">Hard to think that you whole life can pass 
 as a series of acts of subordination.</p>
-      <p class="review">Of all the albums to soundtrack the end of the world that I've listened to, this is easily the most diverse, and weirdly .</p>
+      <p class="review">Of all the albums to soundtrack the end of the world that I've listened to, this is the best and most diverse I've heard in a while.</p>
       <p class="review"><strong>Favorite Song: </strong>Intruder</p>
       <a class="listen" href="https://www.youtube.com/watch?v=KbNjkexjl9E">
         <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>
